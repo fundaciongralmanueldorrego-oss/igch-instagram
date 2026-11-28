@@ -578,8 +578,8 @@
     "0ef5397262d24439af417e70020a54e7": {
       "slug": "recibi-una-llamada-de-una-supuesta-empleada-de-mi-banco-que-conocia-mi-numero-de-cuen-0ef53972",
       "container": "18065203433569070",
-      "status": "pending",
-      "attempt_at": "2026-11-28T21:27:58.640352+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-11-28T21:28:00.158228+00:00",
       "template": "institutional"
     }
   }
