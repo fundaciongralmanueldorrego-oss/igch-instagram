@@ -532,6 +532,13 @@
       "status": "publishing",
       "attempt_at": "2026-11-28T14:17:04.485765+00:00",
       "template": "photo"
+    },
+    "f5edcff757b64357bad1b48f8238f717": {
+      "slug": "el-hogar-conectado-como-disfrutar-de-una-casa-inteligente-con-mayor-seguridad-f5edcff7",
+      "container": "18065134115569070",
+      "status": "pending",
+      "attempt_at": "2026-11-28T15:28:42.830246+00:00",
+      "template": "institutional"
     }
   }
 }
