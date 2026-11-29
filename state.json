@@ -711,8 +711,8 @@
     "5716a4dcd49b4e0e9627e389a47aaa6e": {
       "slug": "dolar-hoy-a-cuanto-cotiza-este-sabado-28-de-noviembre-5716a4dc",
       "container": "18065443979569070",
-      "status": "pending",
-      "attempt_at": "2026-11-29T18:26:26.947849+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-11-29T18:26:28.637002+00:00",
       "template": "photo"
     }
   }
