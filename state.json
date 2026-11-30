@@ -774,8 +774,8 @@
     "45345ca4c451474b845646e0aacc18b0": {
       "slug": "exitos-y-mas-exitos-45345ca4",
       "container": "18065540642569070",
-      "status": "pending",
-      "attempt_at": "2026-11-30T04:52:45.890290+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-11-30T04:52:47.543267+00:00",
       "template": "photo"
     }
   }
