@@ -921,8 +921,8 @@
     "ef21219a5fbc4d3894a1af4a33efaf8d": {
       "slug": "coalicion-saudita-dice-que-derribo-misil-huti-dirigido-a-riad-ef21219a",
       "container": "18065960342569070",
-      "status": "pending",
-      "attempt_at": "2026-12-01T17:01:33.885423+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-01T17:01:35.879840+00:00",
       "template": "photo"
     }
   }
