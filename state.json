@@ -1029,6 +1029,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-03T02:36:24.629939+00:00",
       "template": "photo"
+    },
+    "45723129c1aa4a79bd56ed7a6ca2719f": {
+      "slug": "la-tecnologia-de-la-guerra-low-cost-trastorna-el-poder-disuasorio-de-los-estados-con--45723129",
+      "container": "18066308456569070",
+      "status": "pending",
+      "attempt_at": "2026-12-03T04:55:06.863439+00:00",
+      "template": "photo"
     }
   }
 }
