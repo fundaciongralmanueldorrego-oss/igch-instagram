@@ -1127,6 +1127,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-04T10:20:57.509125+00:00",
       "template": "photo"
+    },
+    "cfed8185474f404eafb964ca3cc255da": {
+      "slug": "aplazan-el-fusilamiento-de-nidal-hasan-autor-de-la-masacre-militar-de-fort-hood-el-de-cfed8185",
+      "container": "18066619715569070",
+      "status": "pending",
+      "attempt_at": "2026-12-04T11:42:31.371473+00:00",
+      "template": "photo"
     }
   }
 }
