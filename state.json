@@ -1414,6 +1414,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-06T16:30:15.943445+00:00",
       "template": "photo"
+    },
+    "8d0bf3ee541e4747af3bd1065ec1ea60": {
+      "slug": "el-megaproyecto-de-ypf-para-exportar-gas-de-vaca-muerta-8d0bf3ee",
+      "container": "18067273574569070",
+      "status": "pending",
+      "attempt_at": "2026-12-06T17:29:45.852728+00:00",
+      "template": "photo"
     }
   }
 }
