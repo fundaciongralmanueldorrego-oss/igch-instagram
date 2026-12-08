@@ -1596,6 +1596,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-08T04:27:21.390609+00:00",
       "template": "photo"
+    },
+    "eb91d1664c844d3ba0ed84369b7a9564": {
+      "slug": "horoscopo-capricornio-de-hoy-06-de-diciembre-de-2026-las-predicciones-para-la-salud-e-eb91d166",
+      "container": "18067671863569070",
+      "status": "pending",
+      "attempt_at": "2026-12-08T05:42:17.675230+00:00",
+      "template": "photo"
     }
   }
 }
