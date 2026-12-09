@@ -1771,6 +1771,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-09T20:35:47.920379+00:00",
       "template": "photo"
+    },
+    "b9449aafc6bc4b7889e1575535e1254b": {
+      "slug": "asi-quedo-conformada-la-final-del-reducido-por-el-segundo-ascenso-a-la-liga-profesion-b9449aaf",
+      "container": "18068154884569070",
+      "status": "pending",
+      "attempt_at": "2026-12-09T21:47:59.923078+00:00",
+      "template": "photo"
     }
   }
 }
