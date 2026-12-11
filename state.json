@@ -1950,8 +1950,8 @@
     "ca2462c819bc4248a9d909ea6fd5c595": {
       "slug": "ficha-limpia-delincuentes-abstenerse-ca2462c8",
       "container": "18068729954569070",
-      "status": "pending",
-      "attempt_at": "2026-12-11T20:54:20.447153+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-11T20:54:22.181510+00:00",
       "template": "photo"
     }
   }
