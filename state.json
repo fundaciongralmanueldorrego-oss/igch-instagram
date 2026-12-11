@@ -1964,8 +1964,8 @@
     "279ea7ea757844b7aef7ffa0bcb9b378": {
       "slug": "hay-alerta-naranja-y-amarilla-por-tormentas-para-este-miercoles-9-de-diciembre-las-pr-279ea7ea",
       "container": "18068760470569070",
-      "status": "pending",
-      "attempt_at": "2026-12-11T23:45:32.246426+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-11T23:45:34.170693+00:00",
       "template": "photo"
     }
   }
