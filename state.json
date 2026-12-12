@@ -1995,6 +1995,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-12T06:41:10.424890+00:00",
       "template": "institutional"
+    },
+    "62360bcb32e8476b8f42fe16e3f72752": {
+      "slug": "ypf-obtiene-un-prestamo-sindicado-internacional-corporativo-por-u-s1-700-millones-62360bcb",
+      "container": "18068863205569070",
+      "status": "pending",
+      "attempt_at": "2026-12-12T08:33:46.849625+00:00",
+      "template": "photo"
     }
   }
 }
