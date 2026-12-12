@@ -1988,6 +1988,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-12T05:05:13.688067+00:00",
       "template": "photo"
+    },
+    "346087dd25314a258586e32e9e1ff828": {
+      "slug": "dolar-hoy-y-dolar-blue-hoy-minuto-a-minuto-a-cuanto-opera-este-miercoles-9-de-diciemb-346087dd",
+      "container": "18068838341569070",
+      "status": "pending",
+      "attempt_at": "2026-12-12T06:41:08.800431+00:00",
+      "template": "institutional"
     }
   }
 }
