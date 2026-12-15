@@ -2450,8 +2450,8 @@
       "template": "photo"
     }
   },
-  "meta_rate_level": 3,
-  "meta_retry_at": "2026-12-15T22:55:38.127694+00:00",
-  "meta_rejected_at": "2026-12-15T18:55:38.127712+00:00",
+  "meta_rate_level": 4,
+  "meta_retry_at": "2026-12-16T03:29:13.720147+00:00",
+  "meta_rejected_at": "2026-12-15T23:29:13.720166+00:00",
   "meta_server_retry": 0
 }
