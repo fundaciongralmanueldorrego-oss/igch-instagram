@@ -445,1696 +445,1938 @@
     "1b0ca1b534124333915a6170e8168453": {
       "slug": "sameep-superviso-el-funcionamiento-de-la-planta-potabilizadora-en-tres-isletas-1b0ca1b5",
       "container": "18064967159569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T00:34:44.865218+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "169baf1a17a5402c964d2db2e84afdd6": {
       "slug": "cuenta-regresiva-para-la-entrega-de-los-martin-fierro-de-la-salud-169baf1a",
       "container": "18064978580569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T02:00:04.562329+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "1c2a1d8f4bd44ed0b3efe3eb5efb2809": {
       "slug": "uno-por-uno-como-voto-cada-senador-la-media-sancion-a-la-reforma-electoral-1c2a1d8f",
       "container": "18064988132569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T03:02:36.189650+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "8bf1648897d346528c5013f708d81272": {
       "slug": "una-campana-busca-reconocer-a-motociclistas-que-fortalecen-la-seguridad-vial-8bf16488",
       "container": "18064996226569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T04:07:15.005806+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "ddf41de1b1ec4c19822c4c388df8d553": {
       "slug": "la-municipalidad-de-resistencia-recupero-un-caballo-en-mal-estado-de-salud-ddf41de1",
       "container": "18065004146569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T05:12:11.804306+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "35601c11aa67470494bf76e095555959": {
       "slug": "castelli-recibio-una-distincion-de-unicef-por-su-trabajo-con-infancias-y-adolescencia-35601c11",
       "container": "18065014280569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T06:15:03.427845+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "930d12d8034d4aca9e79f686ba038117": {
       "slug": "el-ministro-atencia-reafirmo-la-defensa-de-la-salud-publica-frente-al-ajuste-nacional-930d12d8",
       "container": "18065032946569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T07:56:30.768492+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "9efb9a1398f14fdfaea9d34d88fc63d1": {
       "slug": "el-senado-aprobo-la-suspension-de-las-paso-9efb9a13",
       "container": "18065046656569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T09:02:00.099337+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "c8a611ded77b457fac309b7df4c8e1e0": {
       "slug": "el-abogado-lukach-pidio-la-liberacion-de-romildo-lavia-rachz-c8a611de",
       "container": "18065056472569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T10:00:29.934991+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "25b08c802fc74a698e0420b23a19e90d": {
       "slug": "impiden-el-contrabando-de-60-millones-en-cigarrillos-y-hojas-de-coca-25b08c80",
       "container": "18065068589569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T10:59:08.822078+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "79a1db2ac0ff49f9be1a99b19c13d073": {
       "slug": "whatsapp-ya-permite-programar-mensajes-algunos-es-mejor-enviarlos-mas-tarde-79a1db2a",
       "container": "18065081843569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T11:57:21.455870+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "a7511841592e489eaaeb901fc3c1c8c6": {
       "slug": "el-mundo-no-se-pone-de-acuerdo-sobre-los-robots-asesinos-pueden-acelerar-una-escalada-a7511841",
       "container": "18065101499569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T13:12:11.347405+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "35820a390d4a4347aba205af45a49d45": {
       "slug": "luciano-floridi-filosofo-la-teoria-del-apocalipsis-de-la-ia-es-la-suma-de-desinformac-35820a39",
       "container": "18065116739569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T14:17:04.485765+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "f5edcff757b64357bad1b48f8238f717": {
       "slug": "el-hogar-conectado-como-disfrutar-de-una-casa-inteligente-con-mayor-seguridad-f5edcff7",
       "container": "18065134115569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T15:28:45.193113+00:00",
-      "template": "institutional"
+      "template": "institutional",
+      "reason": "container_older_than_24h"
     },
     "77b5197654f1493aac7e1935eaf4c7a2": {
       "slug": "un-mes-con-el-iphone-duo-es-vivir-regreso-al-futuro-77b51976",
       "container": "18065147102569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T16:29:31.165498+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "b2d8a952af5b47429e33f40e4e5efcd6": {
       "slug": "el-gobierno-se-llevo-su-presupuesto-pero-la-oposicion-logro-incluir-el-financiamiento-b2d8a952",
       "container": "18065159618569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T17:29:14.870292+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "f0a231ab82bb4daaafcfbfbb8aee3941": {
       "slug": "el-senado-aprobo-por-unanimidad-la-ley-de-ludopatia-que-cambia-f0a231ab",
       "container": "18065172992569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T18:25:26.661632+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "6860f7bdca974a30bae2d8ad14452a3c": {
       "slug": "arranca-el-juicio-contra-los-encubridores-de-los-vuelos-de-la-muerte-6860f7bd",
       "container": "18065186153569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T19:37:08.471371+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "e4cf1b7abeb04b8e8fe1991e6a153b6a": {
       "slug": "y-usted-calladita-el-ataque-machista-de-feijoo-a-ada-colau-en-el-debate-en-espana-e4cf1b7a",
       "container": "18065193377569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T20:30:09.513116+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "0ef5397262d24439af417e70020a54e7": {
       "slug": "recibi-una-llamada-de-una-supuesta-empleada-de-mi-banco-que-conocia-mi-numero-de-cuen-0ef53972",
       "container": "18065203433569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T21:28:00.158228+00:00",
-      "template": "institutional"
+      "template": "institutional",
+      "reason": "container_older_than_24h"
     },
     "018d323b3f7546ae9d74b12c17763ec7": {
       "slug": "ee-uu-destino-mas-de-81-millones-de-dolares-para-detener-a-849-migrantes-en-guantanam-018d323b",
       "container": "18065210543569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T22:26:16.707512+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "663eb1cf55e244ce926cae5acbcb1b66": {
       "slug": "la-nueva-liga-de-gobernadores-ricos-un-regalo-de-menem-y-alfonsin-que-termino-abriend-663eb1cf",
       "container": "18065217890569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-28T23:24:26.135110+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "22c32957645f4d59adbf3f4cd81a9ab3": {
       "slug": "revelan-un-nuevo-audio-del-arbitro-lobo-medina-en-el-que-pediria-una-coima-al-preside-22c32957",
       "container": "18065225183569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T00:24:18.154633+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "819d2af1862b45f2be8326a1f7b0b8d4": {
       "slug": "como-robo-una-hilux-la-insolita-consulta-a-la-ia-que-permitio-descubrir-una-banda-que-819d2af1",
       "container": "18065239013569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T01:57:24.540074+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "9bd36ba80a2e48b69ee382049235ce5e": {
       "slug": "quiniela-de-santa-fe-resultado-del-sorteo-de-la-nocturna-de-hoy-viernes-27-de-noviemb-9bd36ba8",
       "container": "18065250245569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T02:59:56.715805+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "c227386802084dc8b2c04fe41c348bfb": {
       "slug": "dos-aviones-de-american-airlines-se-rozan-las-alas-en-un-aeropuerto-de-washington-c2273868",
       "container": "18065262512569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T04:08:13.071468+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "a36d0df01c5846f3b3aa8a99222d2d3a": {
       "slug": "lionel-messi-e-inter-miami-sufrieron-un-golpe-en-el-ultimo-minuto-y-quedaron-eliminad-a36d0df0",
       "container": "18065273852569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T05:17:59.642315+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "10443f4214c5443e843c5f4be1e55e16": {
       "slug": "el-nuevo-museo-futurista-donde-conviven-frida-kahlo-picasso-y-star-wars-10443f42",
       "container": "18065290760569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T06:35:12.342799+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "1187cb56071a422b9ba26423eeb27f25": {
       "slug": "5-lugares-donde-las-empanadas-estan-teniendo-un-revival-1187cb56",
       "container": "18065304671569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T07:57:12.617920+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "642ce3de19d1432e92e2c7cd1cdf46bf": {
       "slug": "como-viven-las-familias-del-monte-en-la-provincia-mas-pobre-del-pais-no-tienen-puerta-642ce3de",
       "container": "18065316950569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T09:01:04.020386+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "dc37621fc07b4134bf60ee7543324f5e": {
       "slug": "no-todos-los-julio-cortazar-son-julio-cortazar-dc37621f",
       "container": "18065331107569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T10:02:12.912062+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "75dd5f1e47cf4efebc53aaaeb4803a20": {
       "slug": "el-cansancio-de-los-honestos-75dd5f1e",
       "container": "18065342975569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T11:00:10.381947+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "0f62cdb5446943eb9cbd1f5de7ff7aaf": {
       "slug": "de-las-arepas-al-ceviche-una-mesa-que-reune-los-sabores-de-america-latina-en-caballit-0f62cdb5",
       "container": "18065355602569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T11:58:14.950288+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "73bb50bdfbec46f2b53b2bbffd39594b": {
       "slug": "un-bistro-de-recoleta-donde-los-quesos-de-autor-y-la-cocteleria-tienen-un-lugar-propi-73bb50bd",
       "container": "18065375807569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T13:13:24.243335+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "cfb77a15134040d1bc51c2625d2fca3c": {
       "slug": "la-economia-lleva-15-anos-de-estancamiento-por-que-la-recesion-bajo-el-gobierno-de-ja-cfb77a15",
       "container": "18065390435569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T14:19:52.848172+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "5f7408900a4f4eab80cf39f39f700aa8": {
       "slug": "mas-alla-del-turismo-como-republica-dominicana-busca-convertirse-en-un-hub-logistico--5f740890",
       "container": "18065405180569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T15:27:05.939657+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "f11883c2f52f4471907a35ea7d1cba37": {
       "slug": "que-necesita-argentina-para-exportar-u-s200-000-millones-en-2036-logistica-acuerdos-y-f11883c2",
       "container": "18065418572569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T16:28:11.268407+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "296da4bb8ff14d979a1f52ce9ac9bc54": {
       "slug": "dolar-blue-hoy-a-cuanto-opera-este-sabado-28-de-noviembre-296da4bb",
       "container": "18065433617569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T17:28:13.401864+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "5716a4dcd49b4e0e9627e389a47aaa6e": {
       "slug": "dolar-hoy-a-cuanto-cotiza-este-sabado-28-de-noviembre-5716a4dc",
       "container": "18065443979569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T18:26:28.637002+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "7e9058d53c064083a9cc5a4fab533288": {
       "slug": "obras-sociales-en-crisis-la-cgt-denuncia-que-el-gobierno-pisa-fondos-y-exige-saber-en-7e9058d5",
       "container": "18065455988569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T19:39:05.315790+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "c0bd5daf236d41069f6983de928b5af9": {
       "slug": "ogilvy-caputo-y-la-estrategia-de-la-elusion-sin-respuesta-se-confunde-la-pregunta-c0bd5daf",
       "container": "18065465453569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T20:32:29.127148+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "a37240c8c6004a3f8b393fb6a44bee68": {
       "slug": "narcopolicia-busco-datos-de-un-capo-de-la-droga-preso-y-termino-detenido-en-la-misma--a37240c8",
       "container": "18065472599569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T21:30:34.676201+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "643bf76a5dd9438ebfdf9b3d4771ed10": {
       "slug": "presupuesto-2027-la-oposicion-incluyo-11-billones-para-las-universidades-publicas-643bf76a",
       "container": "18065482208569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T22:29:13.092369+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "b2c84d8d6a824fa1ad29825a79462741": {
       "slug": "bullrich-se-quedo-la-victoria-en-el-senado-y-empuja-su-propio-plan-b2c84d8d",
       "container": "18065491778569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-29T23:28:37.223171+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "1ffb848651fa4dae96775d25bd97c114": {
       "slug": "la-ucr-quiere-quitarle-el-sello-partidario-al-bloque-de-diputados-radicales-que-voto--1ffb8486",
       "container": "18065500799569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T00:30:47.920178+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "77fdd78a0ab54c0580e035c0b1a4c37e": {
       "slug": "un-fuerte-temporal-afecto-gran-parte-de-ee-uu-77fdd78a",
       "container": "18065512979569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T02:06:46.699195+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "417b2fa77a8a4ece92ac7468872b804f": {
       "slug": "una-piedra-en-el-zapato-llamada-universidades-publicas-417b2fa7",
       "container": "18065525270569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T03:14:58.633304+00:00",
-      "template": "institutional"
+      "template": "institutional",
+      "reason": "container_older_than_24h"
     },
     "45345ca4c451474b845646e0aacc18b0": {
       "slug": "exitos-y-mas-exitos-45345ca4",
       "container": "18065540642569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T04:52:47.543267+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "8a7710e2e3a24d6c84bb086184971db1": {
       "slug": "mariana-enriquez-el-terror-es-un-genero-que-siempre-habla-con-su-epoca-8a7710e2",
       "container": "18065561615569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T06:31:15.087958+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "cd9359a0355e4f07b078a73eca8caaa4": {
       "slug": "a-mover-el-culo-patricia-bullrich-sigue-jugando-a-la-intriga-y-esquiva-definiciones-cd9359a0",
       "container": "18065577863569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T08:23:47.099108+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "79431d9615124587bb289c42e0272710": {
       "slug": "armar-el-arbolito-de-navidad-costara-este-ano-un-25-mas-en-saenz-pena-79431d96",
       "container": "18065592053569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T09:58:52.073506+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "9732af5755614463840ab5bd63525f0b": {
       "slug": "este-sabado-puntos-libertad-llega-al-barrio-independencia-de-fontana-9732af57",
       "container": "18065605367569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T11:20:59.682495+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "f0cf764a4ee14193a17f9fe4fdcb9128": {
       "slug": "alejandra-chavez-de-barranqueras-al-campus-nacional-de-judo-paralimpico-f0cf764a",
       "container": "18065622599569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T12:40:39.792958+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "8428ba26a0f1478c9ab369179c3921ab": {
       "slug": "el-gobierno-llamara-a-sesiones-extraordinarias-para-diciembre-8428ba26",
       "container": "18065647265569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T14:07:28.990632+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "805b77b299df4b168ff6b91587395485": {
       "slug": "ferro-critico-al-pj-hay-diputados-que-creen-que-siguen-siendo-ministros-805b77b2",
       "container": "18065665883569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T15:21:20.799547+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "bef9bde781cc4a988dddf0b8cb198922": {
       "slug": "un-ciclista-sufrio-lesiones-graves-tras-chocar-con-una-motocicleta-bef9bde7",
       "container": "18065682266569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T16:40:46.405353+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "56314e88a9654c0ba6767cbd9954c8fb": {
       "slug": "corbalan-brillo-ante-bahamas-y-sigue-enfocado-en-la-clasificacion-mundialista-56314e88",
       "container": "18065694374569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T17:47:01.974459+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "6298a0f982144c6fa1b7f0ba112f2d9f": {
       "slug": "el-zonal-de-automovilismo-baja-el-telon-con-dos-campeonatos-en-juego-6298a0f9",
       "container": "18065712830569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T19:19:49.265539+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "6786f2e5de7d446fbc327be1d8cc4650": {
       "slug": "un-auto-se-incendio-en-avenida-sarmiento-y-otro-vehiculo-resulto-danado-6786f2e5",
       "container": "18065724758569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T20:26:38.038190+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "3bc420c16db44a4281f332e6db80c1a1": {
       "slug": "estudiantes-sale-en-busqueda-de-su-quinta-corona-continental-3bc420c1",
       "container": "18065734616569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T21:39:18.133818+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "305b488ef9534622ad486f26abf5ab0b": {
       "slug": "la-venta-de-pasajes-en-colectivos-de-larga-distancia-esta-en-caida-305b488e",
       "container": "18065742962569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-11-30T22:51:51.154215+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "3b1e45ebc3c94ef8a34ad71b53c750a1": {
       "slug": "el-debate-que-abre-la-nueva-ley-en-el-chaco-3b1e45eb",
       "container": "18065753516569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-01T00:03:23.916331+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "04bfba429ef342aab355f7f539e632df": {
       "slug": "espana-define-su-futuro-politico-04bfba42",
       "container": "18065771978569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-01T02:01:03.665119+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "a1da3a5e95774f7aac1e918ea2876fb7": {
       "slug": "una-avalancha-de-robots-humanoides-chinos-en-busca-de-empleo-para-hacer-la-colada-pla-a1da3a5e",
       "container": "18065798348569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-01T04:14:32.836446+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "921bda5458a04e5eaee542636f984000": {
       "slug": "reclaman-que-el-jefe-de-la-side-explique-ante-el-congreso-el-reclutamiento-de-nuevos--921bda54",
       "container": "18065831225569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-01T06:57:04.590174+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "6510ec5f1f7f4059aee41c06fc4380e7": {
       "slug": "milei-dispuesto-a-no-avalar-recursos-para-las-universidades-y-discapacidad-6510ec5f",
       "container": "18065865395569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-01T09:54:56.484302+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "231988a365414f528a102cc0a631577b": {
       "slug": "el-tribunal-del-mar-rechazo-el-pedido-argentino-para-frenar-la-explotacion-petrolera--231988a3",
       "container": "18065897549569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-01T12:26:56.450960+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "960968b1e5bb4d389b38728a9c223369": {
       "slug": "tras-el-fallo-del-tribunal-del-mar-el-gobierno-destaco-el-reconocimiento-de-la-disput-960968b1",
       "container": "18065932586569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-01T14:52:14.626668+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "ef21219a5fbc4d3894a1af4a33efaf8d": {
       "slug": "coalicion-saudita-dice-que-derribo-misil-huti-dirigido-a-riad-ef21219a",
       "container": "18065960342569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-01T17:01:35.879840+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "6ffdc021f8894143a17c084b877d4d80": {
       "slug": "horoscopo-de-hoy-domingo-29-de-noviembre-las-predicciones-para-la-salud-el-amor-y-el--6ffdc021",
       "container": "18065985833569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-01T19:00:58.327867+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "23de9892c92448239bbe42f3986825ec": {
       "slug": "un-ave-rapaz-rescatada-regreso-a-la-vida-silvestre-despues-de-sobreponerse-a-multiple-23de9892",
       "container": "18066006008569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-01T21:09:21.414497+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "99ae414eabb448a79739ffe492ae59fc": {
       "slug": "horoscopo-acuario-de-hoy-29-de-noviembre-de-2026-las-predicciones-para-la-salud-el-am-99ae414e",
       "container": "18066016772569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-01T22:53:59.639209+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "8d109627edcf4d50b0bb2f495333d07b": {
       "slug": "horoscopo-capricornio-de-hoy-29-de-noviembre-de-2026-las-predicciones-para-la-salud-e-8d109627",
       "container": "18066028442569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-02T00:50:36.263350+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "e09c20aece6e4cb3aad6dceb9a9eeabf": {
       "slug": "oidos-muy-sordos-para-la-predica-del-papa-e09c20ae",
       "container": "18066051572569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-02T03:31:06.399605+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "03bd6eeff45a48709b8c34bc547f9df5": {
       "slug": "ministro-de-economia-se-busca-y-no-se-encuentra-03bd6eef",
       "container": "18066076166569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-02T05:52:18.358179+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "cf59816685d04ea3a5cf29cf68778af1": {
       "slug": "escandalo-en-la-corte-penal-internacional-nuevas-denuncias-por-acoso-laboral-y-conduc-cf598166",
       "container": "18066103616569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-02T08:39:48.778734+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "0b9d1676917c4b70b4dfd979c23d91d6": {
       "slug": "historico-triunfo-de-la-seleccion-argentina-femenina-ante-alemania-en-la-reinauguraci-0b9d1676",
       "container": "18066126242569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-02T11:03:10.848115+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "9e4c254834a14c1688b05e50631244f1": {
       "slug": "horoscopo-de-hoy-lunes-30-de-noviembre-las-predicciones-para-la-salud-el-amor-y-el-di-9e4c2548",
       "container": "18066153710569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-02T13:21:27.318252+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "f58414a7ee5f4ac6b6b887e89531f426": {
       "slug": "horoscopo-piscis-de-hoy-30-de-noviembre-de-2026-las-predicciones-para-la-salud-el-amo-f58414a7",
       "container": "18066189200569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-02T15:58:03.240505+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "bf56e571a5db49f69cea564f83086d34": {
       "slug": "horoscopo-capricornio-de-hoy-30-de-noviembre-de-2026-las-predicciones-para-la-salud-e-bf56e571",
       "container": "18066213848569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-02T18:03:12.162036+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "b886d7ff48854fdc8f8b43ef2cdbcdc0": {
       "slug": "horoscopo-acuario-de-hoy-30-de-noviembre-de-2026-las-predicciones-para-la-salud-el-am-b886d7ff",
       "container": "18066234332569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-02T20:06:49.769733+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "7aab3578c0d84d7d8df6479f511038de": {
       "slug": "el-palacio-de-cien-anos-que-fue-residencia-de-los-pena-sede-de-la-sociedad-rural-arge-7aab3578",
       "container": "18066250112569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-02T22:07:20.691903+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "5ff2bf7717224b218b744e6e051cda4e": {
       "slug": "de-barrio-obrero-a-meca-gastronomica-el-rincon-mas-vibrante-de-atenas-5ff2bf77",
       "container": "18066263855569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-03T00:06:22.918253+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "34167941f73d4366b602c233dfa67d4d": {
       "slug": "pablo-quirno-las-ideas-de-la-libertad-prenden-en-espana-y-en-europa-34167941",
       "container": "18066287441569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-03T02:36:24.629939+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "45723129c1aa4a79bd56ed7a6ca2719f": {
       "slug": "la-tecnologia-de-la-guerra-low-cost-trastorna-el-poder-disuasorio-de-los-estados-con--45723129",
       "container": "18066308456569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-03T04:55:08.610680+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "557b7950022a4e1a8cb6f59cdf8da777": {
       "slug": "vivienda-desempleo-y-tragedias-ferroviarias-el-entretelon-del-triunfo-derechista-en-e-557b7950",
       "container": "18066334832569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-03T07:36:40.950586+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "abcf90635981428b919ec84993569176": {
       "slug": "el-adornigate-no-tiene-fin-nuevos-gastos-de-tarjeta-bajo-sospecha-abcf9063",
       "container": "18066363779569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-03T10:25:25.827968+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "bba6dc80a5e346018371ebec45887935": {
       "slug": "los-expertos-en-ciberseguridad-se-preparan-para-que-la-ia-rompa-el-cifrado-que-sostie-bba6dc80",
       "container": "18066397082569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-03T13:01:29.846329+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "19669c205f62418e9a03bd581718673c": {
       "slug": "ejercito-de-eeuu-mata-a-6-personas-al-atacar-lancha-en-el-caribe-que-supuestamente-tr-19669c20",
       "container": "18066433676569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-03T15:44:09.648629+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "e2ac2a3c99914cbb9865dc42bc5a27db": {
       "slug": "eeuu-vuelve-a-exigir-a-nicaragua-que-libere-allegados-de-lider-indigena-muerto-en-cus-e2ac2a3c",
       "container": "18066481523569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-03T20:14:19.044082+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "e9fdda40850645ff824a306edb61e4de": {
       "slug": "por-que-no-se-anuncian-el-dia-y-la-hora-de-las-semifinales-del-clausura-tironeos-entr-e9fdda40",
       "container": "18066500591569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-03T22:22:34.390871+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "ce2cc4766b2e4beaa9fcdf792d1a5b90": {
       "slug": "una-bola-de-disco-gigante-en-la-playa-que-celebra-la-diversidad-abre-la-art-week-de-m-ce2cc476",
       "container": "18066514964569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T00:26:38.128644+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "1b276dc0c3a3462395745b6b45f2a684": {
       "slug": "macron-pide-a-trump-no-interferir-en-elecciones-de-francia-1b276dc0",
       "container": "18066539414569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T02:56:01.828215+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "7b0196862c3047a79bb0ebee205cbc05": {
       "slug": "acabar-con-la-privacidad-para-luchar-contra-la-pedofilia-la-controvertida-propuesta-d-7b019686",
       "container": "18066552662569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T04:29:58.934639+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "046c22733ea445caaf2e9a8efa49db0e": {
       "slug": "diego-kravetz-renuncia-a-la-side-y-se-lanza-como-candidato-a-intendente-de-lanus-046c2273",
       "container": "18066563585569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T05:45:20.344032+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "4a2047b0f8864d47a009316e0cf4505d": {
       "slug": "kim-jong-un-llego-a-beijing-en-un-tren-blindado-en-su-primera-visita-de-estado-por-qu-4a2047b0",
       "container": "18066578780569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T07:39:44.534039+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "4aff0ed7eef44758b32504a1731e7d99": {
       "slug": "javier-milei-y-sus-medidas-en-vivo-se-reune-la-mesa-politica-y-el-gobierno-define-la--4aff0ed7",
       "container": "18066590894569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T08:54:46.985931+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "b64e02053aad4a2bb34d2a14466e5514": {
       "slug": "a-que-hora-llegan-las-tormentas-al-amba-y-que-barrios-siguen-afectados-por-los-cortes-b64e0205",
       "container": "18066603563569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T10:20:57.509125+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "cfed8185474f404eafb964ca3cc255da": {
       "slug": "aplazan-el-fusilamiento-de-nidal-hasan-autor-de-la-masacre-militar-de-fort-hood-el-de-cfed8185",
       "container": "18066619715569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T11:42:32.955500+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "f21c417544f74683b4a0a80bf42ef859": {
       "slug": "el-juzgado-investiga-a-tiktok-por-la-difusion-de-videos-de-abuso-sexual-infantil-f21c4175",
       "container": "18066635915569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T12:53:02.093063+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "d2865f9cc51e43cab085c0c49153c91b": {
       "slug": "asignaciones-familiares-anses-paga-838-203-beneficios-menos-que-hace-tres-anos-d2865f9c",
       "container": "18066660170569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T14:30:25.826658+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "cd3df4ddcc3f4da6b570856b40ffa93c": {
       "slug": "de-argentina-gnl-a-argentina-lng-que-se-presente-en-ingles-muestra-a-que-intereses-re-cd3df4dd",
       "container": "18066678482569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T15:44:38.534216+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "d4038c60114842249630cd7066e8f476": {
       "slug": "zdero-quedo-entre-los-10-gobernadores-con-mejor-imagen-positiva-del-pais-d4038c60",
       "container": "18066698084569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T17:17:38.031509+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "c1046dba84d44836bed6b9284252670a": {
       "slug": "hasta-las-moscas-estaban-muertas-aparecieron-cuatro-condores-muertos-en-tafi-del-vall-c1046dba",
       "container": "18066713594569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T18:41:01.702184+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "4addfc351b894036887c0405e982d09a": {
       "slug": "brown-evita-aclarar-la-decision-de-los-knicks-de-no-ir-a-la-casa-blanca-4addfc35",
       "container": "18066726173569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T19:52:46.176861+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "3c4561c2c2174c80b0ce9c9ff5832df9": {
       "slug": "record-la-sopera-de-la-coleccion-blaquier-se-subasto-por-us-15-9-millones-3c4561c2",
       "container": "18066736529569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T21:01:29.506578+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "71128a3ebac34b8782e5b084f9cbb28f": {
       "slug": "camara-de-eeuu-aprueba-proyecto-que-refuerza-mecanismo-para-publicar-los-archivos-eps-71128a3e",
       "container": "18066743750569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-04T23:06:01.002345+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "65bd1461ec5c4131856aae7eb5870434": {
       "slug": "camara-de-representantes-aprueba-iniciativa-para-forzar-la-divulgacion-de-mas-archivo-65bd1461",
       "container": "18066744146569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T00:04:34.512219+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "c1084e851ce84d208dad58edf6673d63": {
       "slug": "punto-de-partida-para-el-101-argentino-de-ajedrez-la-atraccion-de-faustino-oro-el-rec-c1084e85",
       "container": "18066744257569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T01:39:39.164461+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "5a3359c16254499a97e0f0dbb62654f9": {
       "slug": "el-auge-de-los-autos-chinos-en-argentina-5a3359c1",
       "container": "18066780323569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T02:46:54.962246+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "34e4338e9e25422983f459842fcd8cb9": {
       "slug": "el-ceo-de-nvidia-admitio-el-desvio-de-chips-hacia-china-al-ser-indagado-en-el-congres-34e4338e",
       "container": "18066797462569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T04:18:18.773451+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "781aa564159e4e7e9b1e5614bf8779ae": {
       "slug": "javier-milei-y-sus-medidas-en-vivo-el-presidente-participa-en-la-apertura-de-la-segun-781aa564",
       "container": "18066812234569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T05:39:56.952585+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "1d4824c8c2aa4af2b3c9cdad0b028f93": {
       "slug": "euro-hoy-en-venezuela-precio-y-cotizacion-de-la-divisa-este-miercoles-2-de-diciembre--1d4824c8",
       "container": "18066825101569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T06:39:46.477651+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "98f1fdc8bef34896917bd9ed15fde326": {
       "slug": "euro-hoy-en-uruguay-precio-y-cotizacion-de-la-divisa-este-miercoles-2-de-diciembre-de-98f1fdc8",
       "container": "18066837278569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T07:59:25.982598+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "d119ca09678c4e09ab1c79e1dea45486": {
       "slug": "euro-hoy-en-peru-precio-y-cotizacion-de-la-divisa-este-miercoles-2-de-diciembre-de-20-d119ca09",
       "container": "18066846788569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T09:05:00.232723+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "895bc0cad3a64468803f83c017a4b1d7": {
       "slug": "euro-hoy-en-paraguay-precio-y-cotizacion-de-la-divisa-este-miercoles-2-de-diciembre-d-895bc0ca",
       "container": "18066855101569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T10:06:40.106584+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "6e6633246c5e4aaea26e1c71ee2b84fd": {
       "slug": "salio-a-la-luz-la-supuesta-interna-entre-la-china-suarez-y-el-elenco-de-en-el-barro-p-6e663324",
       "container": "18066870965569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T11:06:49.114459+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "3192bb2974884a20b2f1954a66f229e4": {
       "slug": "recuperaron-del-fondo-del-mar-22-bloques-del-faro-de-alejandria-y-descubrieron-como-r-3192bb29",
       "container": "18066888587569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T12:01:46.631714+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "e21c1f455bbd4f4fb9daaa5cab08a037": {
       "slug": "boca-una-maquina-de-ganar-goleo-a-platense-en-santiago-del-estero-y-es-campeon-de-la--e21c1f45",
       "container": "18066907187569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T13:17:20.093660+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "437132329dd844f5b67f74050854facb": {
       "slug": "el-escandaloso-penal-con-el-que-deportivo-madryn-el-equipo-cercano-a-chiqui-tapia-le--43713232",
       "container": "18066931514569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T14:31:19.851956+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "b51ebd25acc0426e9871afe577dafe3d": {
       "slug": "mr-mmmmm-se-esta-escapando-el-desopilante-relato-en-el-derby-de-kentucky-en-estados-u-b51ebd25",
       "container": "18066950912569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T16:30:19.316676+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "89719711f38347afba632c225b0d16d7": {
       "slug": "boca-campeon-de-la-copa-argentina-2026-tres-titulos-en-25-dias-para-llegar-a-las-77-e-89719711",
       "container": "18066988481569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T17:31:31.536434+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "b92381d3c1704060b857f3ad3472dc92": {
       "slug": "horoscopo-de-hoy-jueves-03-de-diciembre-las-predicciones-para-la-salud-el-amor-y-el-d-b92381d3",
       "container": "18067019936569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T19:41:04.590254+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "336424ef7b724dec83e140b1ec0dfc20": {
       "slug": "quiniela-nacional-resultado-del-sorteo-de-la-nocturna-de-hoy-miercoles-02-de-diciembr-336424ef",
       "container": "18067044704569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T21:29:40.294566+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "f38954f8b1354e49ac17a609197b2caa": {
       "slug": "veredas-rotas-flores-concentra-las-tres-cuadras-con-mas-reclamos-f38954f8",
       "container": "18067052153569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T22:28:48.025537+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "2cd3c2d04b884b5aaf12fe22af8c9fa1": {
       "slug": "del-esplendor-al-abandono-la-iconica-tienda-de-florida-sigue-esperando-una-oportunida-2cd3c2d0",
       "container": "18067059866569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-05T23:26:38.361738+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "d744a4dee0c24a9ba351b528015bc1eb": {
       "slug": "la-onu-entre-trabas-y-zancadillas-d744a4de",
       "container": "18067068176569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T00:28:38.870009+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "d54ac88a01484060a3708a2c8d730132": {
       "slug": "vacunacion-lamentable-retroceso-d54ac88a",
       "container": "18067081832569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T01:59:32.456761+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "2bf9522ba4574da882a3e42e0ca89031": {
       "slug": "no-alimentar-al-enemigo-2bf9522b",
       "container": "18067093553569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T03:03:11.748627+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "7eae2c7464f14b5c8448cb2e4d4daa33": {
       "slug": "los-sustos-y-la-geopolitica-obligan-a-europa-a-acelerar-esfuerzos-para-dejar-de-ser-u-7eae2c74",
       "container": "18067107413569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T04:10:23.500877+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "46782177a99b4c3c8623b5340c101a79": {
       "slug": "la-nsa-y-ocho-grandes-companias-de-silicon-valley-urgen-pasar-a-la-criptografia-postc-46782177",
       "container": "18067119470569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T05:19:34.621669+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "ac55cfa53018496a908db0ccd290e5c8": {
       "slug": "bruselas-acusa-a-meta-de-falta-de-control-sobre-los-anuncios-fraudulentos-en-instagra-ac55cfa5",
       "container": "18067132982569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T06:40:07.344178+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "53f2e8560029495bb7d8226b1b81d803": {
       "slug": "la-libertad-de-expresion-se-la-bancaron-todos-los-presidentes-incluso-cristina-critic-53f2e856",
       "container": "18067143758569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T07:58:20.415622+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "6ab9cfad6a9c437d8c4e7885da01cdcf": {
       "slug": "explosion-en-una-planta-quimica-de-comodoro-rivadavia-los-residuos-llegaron-al-mar-y--6ab9cfad",
       "container": "18067153994569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T09:03:57.330886+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "c222fee418b24dbb82a56318b7387c7b": {
       "slug": "un-aguila-calva-que-habia-sido-rescatada-con-lesiones-traumaticas-y-un-cuadro-de-desh-c222fee4",
       "container": "18067179623569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T11:02:55.535037+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "2a49afc0efe646988c96b21aa483f628": {
       "slug": "despues-de-10-anos-mario-pergolini-llamo-por-telefono-al-aire-a-andy-kusnetzoff-como--2a49afc0",
       "container": "18067213250569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T13:13:33.582055+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "5d7e4ec169024dfea5c5383d800bfc8b": {
       "slug": "horoscopo-de-hoy-viernes-04-de-diciembre-las-predicciones-para-la-salud-el-amor-y-el--5d7e4ec1",
       "container": "18067226783569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T14:17:16.682737+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "97528a1b59024353830df8bb32baa099": {
       "slug": "horoscopo-piscis-de-hoy-04-de-diciembre-de-2026-las-predicciones-para-la-salud-el-amo-97528a1b",
       "container": "18067246577569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T15:29:43.883384+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "6f9ce01b08d84297bf2ecb735f0a4786": {
       "slug": "la-ciudad-de-las-diagonales-combina-joyas-culturales-verde-y-una-gastronomia-renovada-6f9ce01b",
       "container": "18067260959569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T16:30:15.943445+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "8d0bf3ee541e4747af3bd1065ec1ea60": {
       "slug": "el-megaproyecto-de-ypf-para-exportar-gas-de-vaca-muerta-8d0bf3ee",
       "container": "18067273574569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T17:29:47.833673+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "6675d1f3f49b42f9bb01382247e27659": {
       "slug": "alquiler-temporario-en-la-costa-la-trampa-y-que-tiene-que-decir-el-contrato-antes-de--6675d1f3",
       "container": "18067285064569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T18:27:28.547737+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "ae109872b9cf4277836c97ff04169a0e": {
       "slug": "cartas-de-lectores-eliminen-las-paso-relaciones-con-brasil-desmemoria-ae109872",
       "container": "18067301936569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T19:39:02.044195+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "a079d0fe76f145f4bc4f996c3cf94a06": {
       "slug": "la-estabilizacion-no-siempre-da-resultado-en-las-urnas-a079d0fe",
       "container": "18067321946569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T21:31:50.240367+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "a38bcdfc81ab4a74b6a44efcec69d517": {
       "slug": "milei-excluye-a-los-reprobos-mientras-el-peronismo-suma-incognitas-a38bcdfc",
       "container": "18067330421569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T22:30:21.332622+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "46ecdecc85f041faa4cd955907b2945c": {
       "slug": "quiniela-de-hoy-en-vivo-resultados-de-la-nacional-y-provincial-jueves-3-de-diciembre-46ecdecc",
       "container": "18067337612569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-06T23:28:47.750495+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "ef7ec4b484fd462e8b42bd231d1d992d": {
       "slug": "el-gobierno-sancionara-a-cuatro-empresas-vinculadas-a-sea-lion-por-explotacion-hidroc-ef7ec4b4",
       "container": "18067345937569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T00:30:31.240374+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "f0fdfc1f6fa147d382e611927f20d5bc": {
       "slug": "dolar-bajo-presion-y-poco-margen-para-bajar-las-tasas-que-anticipan-los-bancos-para-2-f0fdfc1f",
       "container": "18067360214569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T02:04:41.786062+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "4e81b3a2b8314dd3b2a4b0761fd13409": {
       "slug": "la-policia-de-la-ciudad-quemo-casi-383-kilos-de-droga-incautada-durante-2026-4e81b3a2",
       "container": "18067372286569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T03:13:15.573884+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "a076337d04bb4c6a9d1206db5c9b1452": {
       "slug": "como-afecta-a-tu-vida-la-amenaza-de-la-ia-a-la-criptografia-tal-y-como-la-conocemos-a076337d",
       "container": "18067387739569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T04:38:32.803570+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "0c10f68daa4048e0bebda9161fb30074": {
       "slug": "el-gobierno-de-ee-uu-pide-a-las-grandes-empresas-de-ia-que-pausen-su-investigacion-en-0c10f68d",
       "container": "18067401596569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T05:54:53.102007+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "44840ec8fff24adbac3880b3ef811b61": {
       "slug": "se-termina-la-isla-de-cocina-la-alternativa-que-gana-espacio-en-los-disenos-de-hogare-44840ec8",
       "container": "18067419716569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T07:50:57.406616+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "36bbc64a841d45ea90d1574868933c02": {
       "slug": "un-caza-f-16-se-estrello-en-el-estrecho-de-ormuz-y-al-piloto-lo-rescato-un-dron-marin-36bbc64a",
       "container": "18067437863569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T09:41:37.513005+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "76bfe22fd80d474ea76165fdf80b0ca6": {
       "slug": "quiniela-de-santa-fe-resultado-del-sorteo-de-la-nocturna-de-hoy-viernes-04-de-diciemb-76bfe22f",
       "container": "18067448396569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T10:56:21.005535+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "62f5844bb3ad49a4807942eeb6aef4f9": {
       "slug": "quiniela-de-cordoba-resultado-del-sorteo-de-la-nocturna-de-hoy-viernes-04-de-diciembr-62f5844b",
       "container": "18067466705569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T12:15:06.715431+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "902530e496ad4b6f87ea69682bc2c475": {
       "slug": "quiniela-nacional-resultado-del-sorteo-de-la-nocturna-de-hoy-viernes-04-de-diciembre-902530e4",
       "container": "18067491671569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T14:05:19.652845+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "537db90585fc4faaac2ee3ef315c83c2": {
       "slug": "horoscopo-de-hoy-sabado-05-de-diciembre-las-predicciones-para-la-salud-el-amor-y-el-d-537db905",
       "container": "18067513328569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T15:20:59.916656+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "d7137c9a81fb41389c119e09a6babde8": {
       "slug": "una-vieja-casona-transformada-en-posada-boutique-que-celebra-el-arte-y-la-buena-vida-d7137c9a",
       "container": "18067539185569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T16:43:48.548567+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "f1f6504b98d34f518af149aa1d2d9bb3": {
       "slug": "cuatro-almacenes-de-campo-para-visitar-el-fin-de-semana-largo-f1f6504b",
       "container": "18067553762569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T17:48:25.088348+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "50649576bd4345e19b30f5457180defd": {
       "slug": "los-jovenes-tienen-necesidad-de-mensajes-y-lideres-creibles-50649576",
       "container": "18067574828569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T19:39:00.567152+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "79f0eba27f7d4930b79912b4e855c165": {
       "slug": "perdio-todo-en-la-inundacion-y-suena-con-volver-a-empezar-quiero-estar-aqui-tener-mi--79f0eba2",
       "container": "18067583336569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T20:46:23.362036+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "639dd744bd8e4879a7c5f55515b2081b": {
       "slug": "por-que-la-argentina-un-pais-rico-ha-vivido-entre-la-inflacion-y-la-pobreza-639dd744",
       "container": "18067594295569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T22:16:36.071963+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "b62a83df5eb44bb9b186cf324b730efb": {
       "slug": "la-vacia-avenida-del-medio-b62a83df",
       "container": "18067605614569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-07T23:40:57.066482+00:00",
-      "template": "institutional"
+      "template": "institutional",
+      "reason": "container_older_than_24h"
     },
     "fbf39c2762744b34a77790d9f9a1012a": {
       "slug": "el-dolar-y-las-reservas-de-2027-entre-la-cosecha-y-las-urnas-hay-suficiente-fbf39c27",
       "container": "18067628834569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T02:05:30.860511+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "7a2954cd16f2447f9c3302dba10fae6e": {
       "slug": "ypf-aplicara-a-las-garrafas-el-sistema-que-usa-para-amortiguar-los-aumentos-de-los-co-7a2954cd",
       "container": "18067643897569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T03:13:30.075543+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "a2fb8dda3e0b494e84eb6cefe37405b2": {
       "slug": "horoscopo-de-hoy-domingo-06-de-diciembre-las-predicciones-para-la-salud-el-amor-y-el--a2fb8dda",
       "container": "18067656635569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T04:27:21.390609+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "eb91d1664c844d3ba0ed84369b7a9564": {
       "slug": "horoscopo-capricornio-de-hoy-06-de-diciembre-de-2026-las-predicciones-para-la-salud-e-eb91d166",
       "container": "18067671863569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T05:42:19.583502+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "76bff0da6a4a411daa39099ffd879ec4": {
       "slug": "horoscopo-piscis-de-hoy-06-de-diciembre-de-2026-las-predicciones-para-la-salud-el-amo-76bff0da",
       "container": "18067686296569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T06:47:39.217002+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "b0714536e5fa44c699387ad6bce288bd": {
       "slug": "horoscopo-acuario-de-hoy-06-de-diciembre-de-2026-las-predicciones-para-la-salud-el-am-b0714536",
       "container": "18067705139569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T08:39:18.371405+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "88046008640846dabb93b07fe22c3240": {
       "slug": "horoscopo-sagitario-de-hoy-06-de-diciembre-de-2026-las-predicciones-para-la-salud-el--88046008",
       "container": "18067723610569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T09:52:33.004852+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "972d6ab914bc49d283d8bc701c4d92b3": {
       "slug": "horoscopo-escorpio-de-hoy-06-de-diciembre-de-2026-las-predicciones-para-la-salud-el-a-972d6ab9",
       "container": "18067739261569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T11:11:57.205765+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "37eebcac294843cdac699a57694436c3": {
       "slug": "hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-6-de-di-37eebcac",
       "container": "18067753853569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T12:21:01.330085+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "0ec43bc2e8d34b3ba7c858311f055f80": {
       "slug": "chapadmalal-el-restaurante-que-abrieron-una-exproductora-del-cirque-du-soleil-y-un-di-0ec43bc2",
       "container": "18067775858569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T13:59:35.120150+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "9c0b8230c48c429491bc5a8317b64fd9": {
       "slug": "venden-una-isla-privada-que-tiene-un-castillo-y-embarcadero-propio-a-poco-mas-de-una--9c0b8230",
       "container": "18067797605569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T15:21:24.033434+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "d92967d8e67c466584796944a18fce8d": {
       "slug": "el-asedio-a-la-salud-privada-d92967d8",
       "container": "18067820084569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T16:46:17.039383+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "b88851cab3a8460cab7db0b21527ef34": {
       "slug": "cartas-de-lectores-escuchar-al-papa-justicia-e-ideologia-feriados-por-doquier-b88851ca",
       "container": "18067852292569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T19:16:17.060100+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "0e5f49db47f34d408bff31df38c4c5da": {
       "slug": "policias-que-honran-su-deber-0e5f49db",
       "container": "18067867658569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T20:35:08.048669+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "0eb5be8007b347ae84aa45c9161af73c": {
       "slug": "el-campo-sostiene-la-economia-pero-la-recuperacion-no-llega-a-los-hogares-0eb5be80",
       "container": "18067883558569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T22:41:27.179531+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "b89c5a7e03554401a74c8060143405c0": {
       "slug": "vender-una-propiedad-en-menos-de-90-dias-como-se-determina-el-precio-correcto-que-err-b89c5a7e",
       "container": "18067891358569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-08T23:43:27.797566+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "d866e0cab78842289c25892ab22a749c": {
       "slug": "paradoja-de-la-tecnologia-la-ia-es-la-principal-amenaza-de-seguridad-para-la-propia-i-d866e0ca",
       "container": "18067901918569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-09T00:45:33.447697+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "d55d5c2f600849269a26114ca82a8aa0": {
       "slug": "los-10-destinos-especiales-para-celebrar-navidad-y-ano-nuevo-en-familia-este-2026-d55d5c2f",
       "container": "18067920968569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-09T02:29:24.107761+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "e33a9a53ef874774aade6ba74f478edc": {
       "slug": "el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer-e33a9a53",
       "container": "18067935773569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-09T04:04:10.809410+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "462c2350c32843f99e72293f8461faf4": {
       "slug": "estilo-pilar-2026-el-diseno-contemporaneo-habita-sls-pilar-residences-462c2350",
       "container": "18067954949569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-09T05:50:40.938579+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "57f5811c83d64a94b3bc21160b229452": {
       "slug": "el-penal-de-montero-a-copetti-en-el-inicio-de-rosario-central-vs-boca-del-siga-siga-d-57f5811c",
       "container": "18067978067569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-09T08:01:44.527043+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "88725a0a0b4f4796a72cb534d5753fd1": {
       "slug": "horoscopo-de-hoy-lunes-07-de-diciembre-las-predicciones-para-la-salud-el-amor-y-el-di-88725a0a",
       "container": "18068001536569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-09T10:06:05.749693+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "a10967eebcf242258f37eadb8ccf64a9": {
       "slug": "leonardo-ponzio-entre-la-emocion-por-llevar-a-river-a-la-final-y-un-sugestivo-mensaje-a10967ee",
       "container": "18068021474569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-09T11:52:51.773748+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "ec6ced30250644d5b189d1b625e44ec5": {
       "slug": "horoscopo-acuario-de-hoy-07-de-diciembre-de-2026-las-predicciones-para-la-salud-el-am-ec6ced30",
       "container": "18068049290569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-09T13:55:24.171092+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "44d35dc57dff4bff829a5c6c3e3c5569": {
       "slug": "horoscopo-piscis-de-hoy-07-de-diciembre-de-2026-las-predicciones-para-la-salud-el-amo-44d35dc5",
       "container": "18068080799569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-09T15:54:57.085227+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "20829e9210be476d9259181b3e793171": {
       "slug": "barcelona-marinera-como-se-reinvento-la-ciudad-de-cara-al-mediterraneo-20829e92",
       "container": "18068107799569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-09T17:44:18.285560+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "2da8bf1997274c83b135863d5f5893fc": {
       "slug": "de-santucho-a-walsh-2da8bf19",
       "container": "18068121404569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-09T18:46:31.580045+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "24a914c8696a4b8d81340c2e7b307777": {
       "slug": "otra-mancha-en-el-ascenso-el-penal-que-no-cobro-rey-hilfer-candidato-a-dirigir-la-fin-24a914c8",
       "container": "18068141681569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-09T20:35:47.920379+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "b9449aafc6bc4b7889e1575535e1254b": {
       "slug": "asi-quedo-conformada-la-final-del-reducido-por-el-segundo-ascenso-a-la-liga-profesion-b9449aaf",
       "container": "18068154884569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-09T21:48:02.803473+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "ac83a7faa9c54d66aa0bd69199a45949": {
       "slug": "siniestros-en-los-medanos-ac83a7fa",
       "container": "18068168756569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-09T23:21:17.697173+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "06132d5d8de5493fabe77341a2bbea94": {
       "slug": "cria-cuervos-el-pp-y-vox-una-convivencia-con-muchos-interrogantes-06132d5d",
       "container": "18068182571569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-10T00:50:38.604487+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "e7598898af9e472f93ec7fc82d330489": {
       "slug": "plazo-fijo-cuanto-deberias-colocar-para-ganar-100-000-e7598898",
       "container": "18068208122569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-10T03:05:45.992620+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "8659693444e045d5a9c1ba987d853f0f": {
       "slug": "espana-y-europa-tratan-de-acelerar-su-paso-a-la-criptografia-postcuantica-tras-la-ale-86596934",
       "container": "18068230748569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-10T05:01:07.641308+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "a64b3351fce3413e9d6ff35245bc6be7": {
       "slug": "trabajaba-doble-turno-para-que-su-esposa-pudiera-estudiar-pero-ella-se-enamoro-de-un--a64b3351",
       "container": "18068254436569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-10T07:01:18.752267+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "447a59b2306640868f0e0d02f1ecfbbd": {
       "slug": "directivo-de-nvidia-contradice-a-jensen-huang-sobre-ventas-a-megaspeed-447a59b2",
       "container": "18068283515569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-10T09:25:21.153907+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "aacfe42dd3b84cf9920f0b44de1fe7e5": {
       "slug": "irs-y-herencias-cuando-las-deudas-tributarias-pueden-afectar-los-bienes-heredados-aacfe42d",
       "container": "18068305034569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-10T11:19:31.948551+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "c360174af6bf4a0babbf0d5d6028325d": {
       "slug": "ante-25-mil-personas-migue-granados-celebro-el-final-de-su-ciclo-en-olga-al-ritmo-de--c360174a",
       "container": "18068333528569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-10T13:16:34.917106+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "5ada269376724560b25f3749caae89a3": {
       "slug": "me-costo-muchisimo-volver-a-encontrar-esa-felicidad-messi-hablo-por-primera-vez-sobre-5ada2693",
       "container": "18068366993569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-10T15:27:35.913007+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "cf16a04217b747d78e4894cf1bb6aa79": {
       "slug": "trump-preve-un-cambio-politico-en-cuba-en-los-proximos-dos-anos-cf16a042",
       "container": "18068391152569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-10T17:14:56.419707+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "6cd05bd703514102b46a1320be8b479f": {
       "slug": "leche-de-burra-un-emprendimiento-argentino-quedo-entre-los-mas-innovadores-del-planet-6cd05bd7",
       "container": "18068415563569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-10T18:59:08.498523+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "9b4534983a4042d88e60b55b09e14c5f": {
       "slug": "ni-sonaba-con-esto-invirtio-us-200-000-con-ocho-amigos-y-recupero-una-bodega-cerrada--9b453498",
       "container": "18068436032569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-10T20:38:35.041660+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "926e41295ab345c3825e8178f0d9c28a": {
       "slug": "australia-una-politica-exterior-multilateral-y-resiliente-926e4129",
       "container": "18068450927569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-10T21:59:53.316383+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "96f57c76c7ca45dab00836a5a13d1f19": {
       "slug": "no-necesitamos-jueces-amigos-sino-jueces-justos-96f57c76",
       "container": "18068464793569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-10T23:37:52.325552+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "3961adc76e5640b69557b42b81dfbc45": {
       "slug": "la-disyuntiva-entre-negacionismo-y-voluntarismo-complica-la-crisis-ambiental-3961adc7",
       "container": "18068475524569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-11T00:49:07.505632+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "2944671d587f47dc973d5d6854ae37a0": {
       "slug": "otra-situacion-de-bullying-y-seguimos-llegando-tarde-2944671d",
       "container": "18068502977569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-11T02:59:04.813235+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "f2928947b2dd431cb27494f1fa8bec11": {
       "slug": "salvaguardas-de-chatgpt-fallaron-en-el-caso-de-una-matanza-en-canada-segun-demanda-f2928947",
       "container": "18068523986569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-11T04:52:12.260239+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "53661e9606094cf3be738c234b212dd9": {
       "slug": "pelosi-primera-mujer-presidenta-de-la-camara-de-representantes-dice-adios-al-capitoli-53661e96",
       "container": "18068542955569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-11T06:50:08.928182+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "6f2fd3f31330457a9018983988d9d687": {
       "slug": "eeuu-incauta-mas-de-450-toneladas-de-productos-quimicos-para-la-fabricacion-de-drogas-6f2fd3f3",
       "container": "18068590970569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-11T10:54:48.865253+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "5d146996a4604db397c76cc9ad058059": {
       "slug": "pelosi-se-despide-del-congreso-de-ee-uu-y-reivindica-su-legado-y-el-papel-de-las-muje-5d146996",
       "container": "18068610698569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-11T12:38:43.518550+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "2bd566fa407a48699adc054c1eae4ed4": {
       "slug": "murio-charles-o-rear-el-hombre-que-viajaba-por-amor-freno-su-auto-y-saco-la-foto-que--2bd566fa",
       "container": "18068639756569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-11T14:32:49.226174+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "93326014d7ea4f4e88bff382625d08b5": {
       "slug": "un-policia-alcoholizado-choco-contra-dos-vehiculos-que-participaban-de-una-peregrinac-93326014",
       "container": "18068669234569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-11T16:14:25.492984+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "29027e5b827f4208bf7758d871759941": {
       "slug": "ambientalistas-advierten-por-la-construccion-de-una-megapastera-que-podria-poner-en-r-29027e5b",
       "container": "18068694794569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-11T17:53:14.553480+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "7a90fd8ddba24f40bcc9218c12f2376f": {
       "slug": "januca-y-navidad-diciembre-contra-la-oscuridad-7a90fd8d",
       "container": "18068717108569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-11T19:40:09.182447+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "ca2462c819bc4248a9d909ea6fd5c595": {
       "slug": "ficha-limpia-delincuentes-abstenerse-ca2462c8",
       "container": "18068729954569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-11T20:54:22.181510+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "e040ef8d690d431c8d25795ee00a9650": {
       "slug": "es-la-globalizacion-una-hidra-o-un-camaleon-e040ef8d",
       "container": "18068744645569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-11T22:19:39.005517+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "279ea7ea757844b7aef7ffa0bcb9b378": {
       "slug": "hay-alerta-naranja-y-amarilla-por-tormentas-para-este-miercoles-9-de-diciembre-las-pr-279ea7ea",
       "container": "18068760470569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-11T23:45:34.170693+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "efeb1558889b440ca794ebb5adb6141f": {
       "slug": "leon-xiv-un-mes-despues-el-pueblo-tiene-la-palabra-efeb1558",
       "container": "18068781959569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-12T01:52:38.899513+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "f316c55299a34098aa2526bc1c039fbb": {
       "slug": "australia-cumple-un-ano-con-las-redes-prohibidas-a-menores-de-16-anos-nuestra-hija-no-f316c552",
       "container": "18068802065569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-12T03:42:58.751017+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "b8ec214b349c4e0f93e3478b018ff5bc": {
       "slug": "terraza-vermu-y-encuentros-un-restaurante-de-colegiales-para-disfrutar-los-dias-de-ve-b8ec214b",
       "container": "18068817644569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-12T05:05:13.688067+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "346087dd25314a258586e32e9e1ff828": {
       "slug": "dolar-hoy-y-dolar-blue-hoy-minuto-a-minuto-a-cuanto-opera-este-miercoles-9-de-diciemb-346087dd",
       "container": "18068838341569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-12T06:41:10.424890+00:00",
-      "template": "institutional"
+      "template": "institutional",
+      "reason": "container_older_than_24h"
     },
     "62360bcb32e8476b8f42fe16e3f72752": {
       "slug": "ypf-obtiene-un-prestamo-sindicado-internacional-corporativo-por-u-s1-700-millones-62360bcb",
       "container": "18068863205569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-12T08:33:48.791616+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "580fb472a34242d7af3ec5c237831cd5": {
       "slug": "la-cadena-smart-fit-invierte-u-s2-millones-para-abrir-dos-nuevos-gimnasios-en-el-pais-580fb472",
       "container": "18068879219569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-12T10:01:54.300152+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "42754431890a4e60b60105c9fadb4375": {
       "slug": "ultimo-ranking-de-pilotos-de-la-f1-en-2026-la-posicion-de-franco-colapinto-y-quien-li-42754431",
       "container": "18068896235569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-12T11:21:14.670217+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "36bd7e14facb4c8caa794a77f398c8d9": {
       "slug": "dolar-blue-hoy-a-cuanto-opera-este-miercoles-9-de-diciembre-36bd7e14",
       "container": "18068917646569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-12T12:39:34.824418+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "6e45e328d6634341bf9be287c9dea5e1": {
       "slug": "dolar-hoy-a-cuanto-cotiza-este-miercoles-9-de-diciembre-6e45e328",
       "container": "18068941646569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-12T14:06:30.978333+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "4f09e03d7be3485abee5a3aa86a180f4": {
       "slug": "el-inesperado-uso-mas-popular-del-asistente-de-ia-de-meta-eliminar-las-cuentas-de-qui-4f09e03d",
       "container": "18068999147569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-12T17:48:36.299748+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "017e04cbeb5c47dcbeccea8c15fd137d": {
       "slug": "en-medio-de-la-interna-con-karina-milei-las-fuerzas-del-cielo-marcharon-al-bcra-y-aco-017e04cb",
       "container": "18069018863569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-12T19:28:11.480078+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "340594734d5647c8ba66c9d125d26c65": {
       "slug": "tragico-temporal-en-paraguay-con-11-muertos-entre-ellos-un-argentino-la-calle-era-un--34059473",
       "container": "18069032048569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-12T20:46:28.504665+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "01d86e713c8b463bbcb9b52189e55b71": {
       "slug": "luis-miguel-en-velez-2027-cuanto-cuestan-las-entradas-y-como-comprarlas-01d86e71",
       "container": "18069047051569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-12T22:27:13.755037+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "cf80e0c8a0f549698ed7c62706b6a257": {
       "slug": "cuando-cobran-el-aguinaldo-los-empleados-publicos-en-diciembre-2026-provincia-por-pro-cf80e0c8",
       "container": "18069077312569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-13T00:59:18.984702+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "9f9b2ef9410b4f8abf27c0d9950452fe": {
       "slug": "nuevos-incidentes-en-el-centro-de-menores-de-lomas-de-zamora-la-tension-se-traslado-a-9f9b2ef9",
       "container": "18069100166569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-13T02:59:40.890432+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "f165f3e9948a45cc88126fc40303a892": {
       "slug": "piratas-en-las-apps-f165f3e9",
       "container": "18069126020569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-13T05:02:31.591760+00:00",
-      "template": "institutional"
+      "template": "institutional",
+      "reason": "container_older_than_24h"
     },
     "06bba898dd0e4cf7a512fd01553b3d19": {
       "slug": "de-ninguna-manera-voy-a-renunciar-agustin-salvia-resiste-a-la-presion-de-milei-y-conf-06bba898",
       "container": "18069148550569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-13T07:14:54.038149+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "31d6eeb6a4b942599a1940cc3729b128": {
       "slug": "la-uca-respaldo-a-agustin-salvia-tras-los-ataques-de-javier-milei-por-la-medicion-de--31d6eeb6",
       "container": "18069175145569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-13T09:13:05.717166+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "749d9d926442440b92dea5a6e63dc0f4": {
       "slug": "el-gobierno-cedio-mas-fondos-a-las-universidades-y-hay-acuerdo-para-tratar-el-presupu-749d9d92",
       "container": "18069195107569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-13T10:45:30.180793+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "b5891e4a4a5d45f8b05a73ca47574dfd": {
       "slug": "nuevo-primer-ministro-en-israel-gadi-eisenkot-obtiene-el-apoyo-del-parlamento-y-pone--b5891e4a",
       "container": "18069215987569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-13T12:15:55.218948+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "1e321851852b492080348aef37622542": {
       "slug": "encontraron-muerto-al-jefe-de-administracion-del-pami-de-santa-cruz-en-medio-de-una-i-1e321851",
       "container": "18069240725569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-13T13:50:59.456518+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "c1d4122a5e96460ab7103e95887327cb": {
       "slug": "cuando-cobran-el-aguinaldo-los-jubilados-de-anses-en-diciembre-2026-fechas-y-montos-c1d4122a",
       "container": "18069269906569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-13T15:24:25.156901+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "07bc76bf3f8a4e49be63b2a8dcd5238e": {
       "slug": "el-oficialismo-logro-dictamen-para-la-alianza-estrategica-con-estados-unidos-entre-cr-07bc76bf",
       "container": "18069353423569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-13T21:45:34.255167+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "1fa7ebbb851c475cb79a4286a2425142": {
       "slug": "un-diplomatico-brasileno-se-mostro-con-opositores-al-gobierno-y-pidio-honrar-el-legad-1fa7ebbb",
       "container": "18069378533569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-14T00:47:10.534766+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "container_older_than_24h"
     },
     "a809c26c450047cf97615af2f7a48c3b": {
       "slug": "la-organizacion-nacional-de-trasplantes-sufre-un-ciberataque-a809c26c",
