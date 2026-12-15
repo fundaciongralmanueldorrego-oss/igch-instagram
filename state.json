@@ -2413,9 +2413,10 @@
     "0cd62ead0b984c32b86173a8fb750d42": {
       "slug": "preparan-regalos-de-navidad-para-500-ninos-en-haiti-0cd62ead",
       "container": "18069803114569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-15T10:11:39.130445+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   }
 }
