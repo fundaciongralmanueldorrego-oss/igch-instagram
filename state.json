@@ -2425,6 +2425,13 @@
       "attempt_at": "2026-12-15T14:25:10.712130+00:00",
       "template": "photo",
       "reason": "ERROR"
+    },
+    "0d793fbb870542619fe6535d6caf0d0d": {
+      "slug": "anses-semana-del-14-al-18-estas-son-las-fechas-de-cobro-para-jubilados-y-pensionados--0d793fbb",
+      "container": "18069890072569070",
+      "status": "pending",
+      "attempt_at": "2026-12-15T15:49:29.177935+00:00",
+      "template": "photo"
     }
   },
   "meta_rate_level": 1,
