@@ -2421,9 +2421,10 @@
     "8a86d2e7ceae48ba932824cad1d0bdd7": {
       "slug": "mamelodi-sundowns-hace-historia-en-la-copa-intercontinental-elimino-al-palmeiras-por--8a86d2e7",
       "container": "18069866438569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-15T14:25:10.712130+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 1,
