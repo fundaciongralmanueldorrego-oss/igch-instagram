@@ -141,6 +141,12 @@ def persist(state,files=()):
         git('commit','-m','IGCH: estado editorial de Instagram [skip ci]'); git('push','origin','HEAD:'+os.environ['IG_BRANCH'])
     return git('rev-parse','HEAD')
 
+class MetaRateLimit(RuntimeError):
+    def __init__(self,message,retry_after=0):
+        super().__init__(message)
+        self.retry_after=retry_after
+
+
 def api(method,edge,**params):
     version=os.getenv('META_GRAPH_VERSION') or 'v25.0'
     if not re.fullmatch(r'v\d+\.\d+',version) or not re.fullmatch(r'\d+(?:/[a-z_]+)?',edge): raise ValueError('ruta Graph inválida')
@@ -148,7 +154,13 @@ def api(method,edge,**params):
     try: data=r.json()
     except ValueError: raise RuntimeError('Meta devolvió respuesta no JSON (HTTP '+str(r.status_code)+')') from None
     if not r.ok or 'error' in data:
-        e=data.get('error',{}); raise RuntimeError(f"Meta HTTP {r.status_code}; code={e.get('code')}; subcode={e.get('error_subcode')}")
+        e=data.get('error',{})
+        message=f"Meta HTTP {r.status_code}; code={e.get('code')}; subcode={e.get('error_subcode')}"
+        if r.status_code==429 or str(e.get('code')) in ('4','17','32','613'):
+            try: retry_after=max(0,int(r.headers.get('Retry-After','0')))
+            except (ValueError,TypeError): retry_after=0
+            raise MetaRateLimit(message,retry_after)
+        raise RuntimeError(message)
     return data
 
 def wait_ready(cid):
@@ -158,18 +170,58 @@ def wait_ready(cid):
         time.sleep(5)
     return 'IN_PROGRESS'
 
-def recover(state):
+def recover(state,limit=None):
+    # Preserve uncertain publication history, but never poll expired containers.
+    cutoff=now()-timedelta(hours=24)
+    active=[]; changed=0
     for p in state['posts'].values():
         if p.get('status') not in ('pending','publishing'): continue
+        attempted=parse_date(p.get('attempt_at')) if p.get('attempt_at') else now()
+        if attempted<=cutoff:
+            p.update(status='review' if p['status']=='publishing' else 'failed',
+                     reason='container_older_than_24h')
+            changed+=1
+        else: active.append(p)
+    if changed:
+        persist(state)
+        print('Contenedores vencidos archivados sin repetir publicaciones:',changed)
+    budget=max(0,CFG['max_per_run'] if limit is None else limit)
+    used=0
+    for p in sorted(active,key=lambda p:parse_date(p.get('attempt_at')),reverse=True)[:budget]:
+        used+=1
         s=api('GET',p['container'],fields='status_code').get('status_code')
         if s=='PUBLISHED':
             p.update(status='published',published_at=stamp()); persist(state)
         elif p['status']=='publishing':
-            # Respuesta incierta: no repetir automáticamente una publicación.
+            # An ambiguous prior publish is never repeated.
+            if s in ('ERROR','EXPIRED'):
+                p.update(status='review',reason=s); persist(state)
             print('Revisión manual requerida:',p['slug'],s)
         elif s in ('ERROR','EXPIRED'):
             p.update(status='failed',reason=s); persist(state)
         elif s=='FINISHED': publish_container(state,p)
+    return used
+
+
+def run_publication(arr,state):
+    if parse_date(state.get('meta_retry_at'))>now():
+        print('Pausa por límite de Meta hasta:',state['meta_retry_at'])
+        return
+    try:
+        used=recover(state)
+        for a in select(arr,state,max(0,CFG['max_per_run']-used)):
+            send(a,state)
+    except MetaRateLimit as exc:
+        level=min(4,int(state.get('meta_rate_level',0))+1)
+        delay=max(2*3600*2**(level-1),exc.retry_after)
+        state.update(meta_rate_level=level,meta_retry_at=(now()+timedelta(seconds=delay)).isoformat())
+        persist(state)
+        print('Límite de Meta:',exc,'; próximo intento desde:',state['meta_retry_at'])
+        return
+    if state.get('meta_retry_at') or state.get('meta_rate_level'):
+        state.pop('meta_retry_at',None); state.pop('meta_rate_level',None)
+        persist(state)
+
 
 def publish_container(state,p):
     p.update(status='publishing',attempt_at=stamp()); persist(state)
@@ -220,7 +272,6 @@ def main():
     state=json.loads(STATE.read_text(encoding='utf-8'))
     if not state['start_at']:
         state['start_at']=stamp(); persist(state); print('Activación inicial: solo se publicarán noticias nuevas desde ahora.'); return
-    recover(state)
-    for a in select(arr,state,CFG['max_per_run']): send(a,state)
+    run_publication(arr,state)
 
 if __name__=='__main__': main()
