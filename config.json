@@ -8,5 +8,6 @@
   "max_per_24h": 60,
   "max_age_hours": 72,
   "sensitive_slugs": [],
-  "excluded_slugs": []
+  "excluded_slugs": [],
+  "publish_request": "2026-12-15-manual-retry"
 }
