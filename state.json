@@ -2437,9 +2437,10 @@
     "cca6bb3f62a5458c9d43afc63e40d3c0": {
       "slug": "horoscopo-de-hoy-sabado-12-de-diciembre-las-predicciones-para-la-salud-el-amor-y-el-d-cca6bb3f",
       "container": "18069945074569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-15T18:55:33.312176+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 3,
