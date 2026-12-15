@@ -2425,5 +2425,9 @@
       "attempt_at": "2026-12-15T14:25:10.712130+00:00",
       "template": "photo"
     }
-  }
+  },
+  "meta_rate_level": 1,
+  "meta_retry_at": "2026-12-15T15:25:16.348193+00:00",
+  "meta_rejected_at": "2026-12-15T14:25:16.348213+00:00",
+  "meta_server_retry": 0
 }
