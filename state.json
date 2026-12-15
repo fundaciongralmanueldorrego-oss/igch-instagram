@@ -2393,6 +2393,13 @@
       "attempt_at": "2026-12-14T22:22:22.584302+00:00",
       "template": "photo",
       "reason": "ERROR"
+    },
+    "8d46476dec1e40358084d4b4a6f80c1d": {
+      "slug": "etiquetas-inteligentes-como-funcionan-los-localizadores-bluetooth-y-que-riesgos-tiene-8d46476d",
+      "container": "18069734912569070",
+      "status": "pending",
+      "attempt_at": "2026-12-15T03:51:14.503001+00:00",
+      "template": "photo"
     }
   }
 }
