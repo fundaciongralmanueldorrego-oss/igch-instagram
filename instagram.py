@@ -213,13 +213,14 @@ def run_publication(arr,state):
             send(a,state)
     except MetaRateLimit as exc:
         level=min(4,int(state.get('meta_rate_level',0))+1)
-        delay=max(2*3600*2**(level-1),exc.retry_after)
-        state.update(meta_rate_level=level,meta_retry_at=(now()+timedelta(seconds=delay)).isoformat())
+        delay=max(min(3600*2**(level-1),4*3600),exc.retry_after)
+        state.update(meta_rate_level=level,meta_retry_at=(now()+timedelta(seconds=delay)).isoformat(),meta_rejected_at=stamp(),meta_server_retry=exc.retry_after)
         persist(state)
         print('Límite de Meta:',exc,'; próximo intento desde:',state['meta_retry_at'])
         return
     if state.get('meta_retry_at') or state.get('meta_rate_level'):
         state.pop('meta_retry_at',None); state.pop('meta_rate_level',None)
+        state.pop('meta_rejected_at',None); state.pop('meta_server_retry',None)
         persist(state)
 
 
