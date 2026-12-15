@@ -2405,9 +2405,10 @@
     "7ac3b7164c444133bb97e3bee66e7d1c": {
       "slug": "el-movimiento-misionero-mundial-reunio-a-pastores-de-164-zonas-de-peru-en-el-callao-7ac3b716",
       "container": "18069760412569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-15T05:55:34.883542+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 2,
