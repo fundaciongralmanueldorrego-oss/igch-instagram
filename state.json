@@ -2388,9 +2388,10 @@
     "4aa1e2a64cf84602bba9d5e28bb8b6c0": {
       "slug": "echaron-al-jefe-de-la-fuerza-aerea-a-meses-del-escandalo-que-genero-con-chile-por-dec-4aa1e2a6",
       "container": "18069661004569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-14T22:22:22.584302+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   }
 }
