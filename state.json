@@ -2397,9 +2397,10 @@
     "8d46476dec1e40358084d4b4a6f80c1d": {
       "slug": "etiquetas-inteligentes-como-funcionan-los-localizadores-bluetooth-y-que-riesgos-tiene-8d46476d",
       "container": "18069734912569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-15T03:51:16.288472+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 1,
