@@ -2461,9 +2461,10 @@
     "1f9ddadcbb2b49d6ab97c065eb86f92a": {
       "slug": "mauricio-macri-mantiene-abierta-la-negociacion-con-milei-pero-deja-jugar-a-lacunza-y--1f9ddadc",
       "container": "18070085492569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-16T08:09:10.804149+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
