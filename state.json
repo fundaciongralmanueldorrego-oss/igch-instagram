@@ -2481,6 +2481,13 @@
       "attempt_at": "2026-12-16T17:45:35.286851+00:00",
       "template": "photo",
       "reason": "ERROR"
+    },
+    "1c3abcd670fe4a63a47d89a08ac3148c": {
+      "slug": "nueva-encuesta-electoral-midieron-para-primera-vuelta-y-balotaje-a-milei-vs-bullrich--1c3abcd6",
+      "container": "18070280918569070",
+      "status": "pending",
+      "attempt_at": "2026-12-16T21:50:08.577634+00:00",
+      "template": "photo"
     }
   },
   "meta_rate_level": 4,
