@@ -2477,9 +2477,10 @@
     "794fe754759849769da725ea7e955623": {
       "slug": "feliz-cumple-javi-794fe754",
       "container": "18070230269569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-16T17:45:35.286851+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
