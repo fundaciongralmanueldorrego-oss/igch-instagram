@@ -2517,9 +2517,10 @@
     "584fc5b2ed3541bd907b2a0ba28e5648": {
       "slug": "consejeria-filosofica-el-arte-de-pensar-para-comprender-los-problemas-de-la-vida-coti-584fc5b2",
       "container": "18070505600569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-17T15:50:20.618154+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
