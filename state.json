@@ -2509,9 +2509,10 @@
     "0d7f13a7a43e4ac5bd212ac521732bda": {
       "slug": "la-inteligencia-artificial-da-impulso-en-la-industria-0d7f13a7",
       "container": "18070431512569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-17T11:49:51.772473+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
