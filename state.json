@@ -2493,9 +2493,10 @@
     "3fe13f3aa0ba41ceab522bbef6787bf9": {
       "slug": "super-nino-en-argentina-en-vivo-cuando-llegara-el-pico-de-las-lluvias-y-cuales-seran--3fe13f3a",
       "container": "18070325237569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-17T02:26:27.130806+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
