@@ -2501,9 +2501,10 @@
     "a585336eda094786b64b4a97b8454373": {
       "slug": "lanzar-un-ciberataque-sin-saber-programar-asi-permite-la-ia-a-cualquiera-convertirse--a585336e",
       "container": "18070381022569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-17T07:43:43.253981+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
