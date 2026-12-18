@@ -2525,9 +2525,10 @@
     "d62a7e5c64a74a3da91687110dc5b98b": {
       "slug": "lucas-leys-y-el-equipo-de-e625-celebraron-25-anos-de-trabajo-con-lideres-juveniles-d62a7e5c",
       "container": "18070584707569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-17T20:50:41.981540+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
