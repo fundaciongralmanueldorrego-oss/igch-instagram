@@ -2545,6 +2545,13 @@
       "attempt_at": "2026-12-18T06:20:30.256334+00:00",
       "template": "photo",
       "reason": "ERROR"
+    },
+    "879ac6550b4a475ab83ec8fc3c0a34f5": {
+      "slug": "a-cuatro-meses-del-terremoto-world-vision-asistio-a-mas-de-16-000-ninos-en-colombia-879ac655",
+      "container": "18070762046569070",
+      "status": "pending",
+      "attempt_at": "2026-12-18T10:53:21.624744+00:00",
+      "template": "photo"
     }
   },
   "meta_rate_level": 4,
