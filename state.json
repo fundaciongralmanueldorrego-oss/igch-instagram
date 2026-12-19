@@ -2573,9 +2573,10 @@
     "338c33f4e92a41e6a12afce3e87144d5": {
       "slug": "calendario-2027-para-imprimir-todos-los-feriados-de-argentina-mes-por-mes-338c33f4",
       "container": "18070946222569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-18T23:40:52.560790+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
