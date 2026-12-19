@@ -2589,9 +2589,10 @@
     "8c5f83183f7a444d99e6a52dc39349bc": {
       "slug": "fuerte-interna-en-el-peronismo-chaqueno-laura-fogar-denuncio-agravios-de-sus-propios--8c5f8318",
       "container": "18071052236569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-19T08:21:25.433381+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
