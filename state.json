@@ -2597,9 +2597,10 @@
     "77753a306ce24e3eb91f5b11a0659ab8": {
       "slug": "meme-de-la-semana-77753a30",
       "container": "18071114261569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-19T12:56:11.700058+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
