@@ -2581,9 +2581,10 @@
     "5678b310c1f34806912cb959bcada043": {
       "slug": "las-brechas-de-datos-en-las-empresas-se-triplican-en-un-ano-los-ciberataques-constant-5678b310",
       "container": "18071000840569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-19T04:20:54.324520+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
