@@ -2629,9 +2629,10 @@
     "d8266350ba6a4571ab344de57ea9f5e8": {
       "slug": "que-pasa-con-tus-archivos-en-la-nube-si-dejas-de-pagar-una-suscripcion-d8266350",
       "container": "18071378879569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-20T10:50:30.938403+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
