@@ -2633,6 +2633,13 @@
       "attempt_at": "2026-12-20T10:50:30.938403+00:00",
       "template": "photo",
       "reason": "ERROR"
+    },
+    "417f0afd9c394bf3bbbbd8f62e49adc9": {
+      "slug": "dos-jueces-golpeados-por-el-caso-afa-favorecieron-a-cristina-kirchner-en-la-polemica--417f0afd",
+      "container": "18071447108569070",
+      "status": "pending",
+      "attempt_at": "2026-12-20T16:09:25.423870+00:00",
+      "template": "photo"
     }
   },
   "meta_rate_level": 4,
