@@ -2621,9 +2621,10 @@
     "40d9f01d04fe43bebb18cb3413b255a5": {
       "slug": "global-news-alliance-lanza-la-campana-icu-cuba-para-dar-voz-a-creyentes-perseguidos-40d9f01d",
       "container": "18071315876569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-20T04:59:38.726787+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
