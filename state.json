@@ -2605,9 +2605,10 @@
     "37a35314b86b49f38c2106a44d041234": {
       "slug": "derecho-a-estar-cansados-deber-de-descansar-37a35314",
       "container": "18071200871569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-19T17:39:43.126650+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
