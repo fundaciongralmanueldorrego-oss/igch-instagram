@@ -2613,9 +2613,10 @@
     "7595abcfdb7049ecb15849a2f1f24862": {
       "slug": "consejo-evangelico-filipino-pide-revisar-proyectos-contra-la-discriminacion-7595abcf",
       "container": "18071266046569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-20T00:02:29.490034+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
