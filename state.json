@@ -2641,6 +2641,13 @@
       "attempt_at": "2026-12-20T16:09:27.225617+00:00",
       "template": "photo",
       "reason": "ERROR"
+    },
+    "e87e078ffa3649ce819febeb45552b83": {
+      "slug": "en-2027-vuelve-la-eleccion-del-menos-malo-e87e078f",
+      "container": "18071516912569070",
+      "status": "pending",
+      "attempt_at": "2026-12-20T23:34:36.020516+00:00",
+      "template": "photo"
     }
   },
   "meta_rate_level": 4,
