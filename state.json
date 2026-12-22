@@ -2661,9 +2661,10 @@
     "a54a5f312173465e922ee113d38865b4": {
       "slug": "exmisionero-condenado-a-33-anos-de-prision-por-abusar-sexualmente-de-ninos-en-haiti-a54a5f31",
       "container": "18071737094569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-21T19:50:11.670723+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
