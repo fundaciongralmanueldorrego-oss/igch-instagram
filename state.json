@@ -2685,9 +2685,10 @@
     "a7ee132552f7404b81e77b089f6cfbf8": {
       "slug": "murio-luis-landriscina-el-narrador-que-convirtio-el-relato-costumbrista-en-un-arte-ar-a7ee1325",
       "container": "18071935337569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-22T16:45:37.823376+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
