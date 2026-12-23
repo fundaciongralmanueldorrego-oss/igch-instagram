@@ -2717,9 +2717,10 @@
     "bc62fded250c4341829f0c856ceea8e9": {
       "slug": "tras-el-swap-con-ee-uu-caputo-confirmo-que-ya-recibio-us-1-800-millones-de-china-para-bc62fded",
       "container": "18072177857569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-23T16:38:32.927095+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
