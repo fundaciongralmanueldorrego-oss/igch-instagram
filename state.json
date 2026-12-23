@@ -2713,6 +2713,13 @@
       "attempt_at": "2026-12-23T09:08:08.970754+00:00",
       "template": "photo",
       "reason": "ERROR"
+    },
+    "bc62fded250c4341829f0c856ceea8e9": {
+      "slug": "tras-el-swap-con-ee-uu-caputo-confirmo-que-ya-recibio-us-1-800-millones-de-china-para-bc62fded",
+      "container": "18072177857569070",
+      "status": "pending",
+      "attempt_at": "2026-12-23T16:38:30.504208+00:00",
+      "template": "photo"
     }
   },
   "meta_rate_level": 4,
