@@ -2709,9 +2709,10 @@
     "86dbc739e4b24a7a9a4e1016d0c4b8cc": {
       "slug": "crece-la-polemica-por-la-tobillera-de-cristina-kirchner-la-corte-ya-habia-ratificado--86dbc739",
       "container": "18072086015569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-23T09:08:08.970754+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
