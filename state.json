@@ -2741,9 +2741,10 @@
     "ad7a1f68457a47c383629544c31e037b": {
       "slug": "openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando--ad7a1f68",
       "container": "18072330731569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-24T08:51:40.797305+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
