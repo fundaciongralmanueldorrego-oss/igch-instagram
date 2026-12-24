@@ -2725,9 +2725,10 @@
     "b74e6d9df7544ab591e401977b24cebe": {
       "slug": "las-otras-paso-que-pueden-ser-claves-y-el-contraste-economico-que-mas-preocupa-b74e6d9d",
       "container": "18072229355569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-23T21:36:32.098656+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
