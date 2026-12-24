@@ -2733,9 +2733,10 @@
     "08eaa383c79947eea53fea3588be85e9": {
       "slug": "la-despedida-de-carlos-tevez-la-bombonera-le-recordo-al-apache-por-que-es-el-jugador--08eaa383",
       "container": "18072256064569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-24T01:56:21.028189+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
