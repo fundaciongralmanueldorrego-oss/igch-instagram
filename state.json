@@ -2773,9 +2773,10 @@
     "760bb5b2de5341dcac59e3159722561f": {
       "slug": "luis-de-la-fuente-cinco-llamadas-para-dar-las-gracias-760bb5b2",
       "container": "18072592136569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-25T09:00:18.194293+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
