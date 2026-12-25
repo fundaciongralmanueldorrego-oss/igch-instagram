@@ -2777,6 +2777,13 @@
       "attempt_at": "2026-12-25T09:00:18.194293+00:00",
       "template": "photo",
       "reason": "ERROR"
+    },
+    "388d6d9d51974700b279321cd747653c": {
+      "slug": "xbox-live-sufre-una-caida-global-que-impide-a-los-usuarios-iniciar-sesion-388d6d9d",
+      "container": "18072685316569070",
+      "status": "pending",
+      "attempt_at": "2026-12-25T16:35:35.847464+00:00",
+      "template": "photo"
     }
   },
   "meta_rate_level": 4,
