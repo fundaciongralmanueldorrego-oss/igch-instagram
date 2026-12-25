@@ -2781,9 +2781,10 @@
     "388d6d9d51974700b279321cd747653c": {
       "slug": "xbox-live-sufre-una-caida-global-que-impide-a-los-usuarios-iniciar-sesion-388d6d9d",
       "container": "18072685316569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-25T16:35:37.556369+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
