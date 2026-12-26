@@ -2797,9 +2797,10 @@
     "dc71fa30f5da469fae104afa6f577bc3": {
       "slug": "la-foto-de-la-cadena-nacional-los-ministros-que-acompanaron-a-milei-y-los-que-se-ubic-dc71fa30",
       "container": "18072763055569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-26T01:47:27.760933+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
