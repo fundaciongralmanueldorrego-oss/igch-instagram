@@ -2805,9 +2805,10 @@
     "ce1f11871e46436588becbeae431b34f": {
       "slug": "una-auditoria-inedita-de-las-tripas-de-anthropic-delata-el-escaso-control-sobre-las-i-ce1f1187",
       "container": "18072832061569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-26T08:39:14.386530+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
