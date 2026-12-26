@@ -2813,9 +2813,10 @@
     "9e60301528104fcf9e223ae7d1dc27d4": {
       "slug": "exclusivo-en-redadas-migratorias-pagan-justos-por-pecadores-alerta-gabriel-salguero-9e603015",
       "container": "18072901019569070",
-      "status": "publishing",
+      "status": "review",
       "attempt_at": "2026-12-26T15:17:57.482730+00:00",
-      "template": "photo"
+      "template": "photo",
+      "reason": "ERROR"
     }
   },
   "meta_rate_level": 4,
