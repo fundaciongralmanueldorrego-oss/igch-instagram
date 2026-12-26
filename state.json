@@ -2793,6 +2793,13 @@
       "attempt_at": "2026-12-25T21:38:02.808481+00:00",
       "template": "photo",
       "reason": "ERROR"
+    },
+    "dc71fa30f5da469fae104afa6f577bc3": {
+      "slug": "la-foto-de-la-cadena-nacional-los-ministros-que-acompanaron-a-milei-y-los-que-se-ubic-dc71fa30",
+      "container": "18072763055569070",
+      "status": "pending",
+      "attempt_at": "2026-12-26T01:47:26.197803+00:00",
+      "template": "photo"
     }
   },
   "meta_rate_level": 4,
