@@ -2862,9 +2862,11 @@
     "d0a80a05203548e784e68a251e751ff5": {
       "slug": "en-un-mensaje-de-navidad-andy-burnham-reivindico-la-autodeterminacion-de-los-islenos--d0a80a05",
       "container": "18073180190569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-27T21:27:26.357658+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18087322148444645",
+      "published_at": "2026-12-27T21:27:30.698824+00:00"
     }
   },
   "meta_rate_level": 4,
