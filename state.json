@@ -2889,9 +2889,11 @@
     "8431442a7859414d8457e69de2c23572": {
       "slug": "feriados-2027-en-argentina-las-mejores-fechas-para-tomarse-vacaciones-y-aprovechar-lo-8431442a",
       "container": "18073213133569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-28T01:43:56.895337+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18615364264064366",
+      "published_at": "2026-12-28T01:44:02.452903+00:00"
     }
   }
 }
