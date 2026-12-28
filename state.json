@@ -2934,9 +2934,11 @@
     "b14e4d73c79e46089250d10e0e2a9713": {
       "slug": "navidad-en-llamas-en-comodoro-rivadavia-el-uso-de-pirotecnia-y-el-viento-desataron-un-b14e4d73",
       "container": "18073382090569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-28T20:00:59.502895+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17972685960230589",
+      "published_at": "2026-12-28T20:01:05.066885+00:00"
     }
   }
 }
