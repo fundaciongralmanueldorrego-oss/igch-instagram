@@ -2925,9 +2925,11 @@
     "438bab4cc88e4a2ca40f7e0fb580e57c": {
       "slug": "horoscopo-de-hoy-viernes-25-de-diciembre-las-predicciones-para-la-salud-el-amor-y-el--438bab4c",
       "container": "18073382069569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-28T20:00:43.689193+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18142100440634545",
+      "published_at": "2026-12-28T20:00:48.929032+00:00"
     }
   }
 }
