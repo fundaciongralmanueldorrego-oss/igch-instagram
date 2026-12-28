@@ -2916,9 +2916,11 @@
     "3bb57c91ddd5436db220f563074ad0f6": {
       "slug": "mas-de-400-nadadores-desafiaron-el-frio-del-mediterraneo-en-una-tradicional-competenc-3bb57c91",
       "container": "18073272959569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-28T08:53:54.514040+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18670378780009044",
+      "published_at": "2026-12-28T08:54:00.015707+00:00"
     }
   }
 }
