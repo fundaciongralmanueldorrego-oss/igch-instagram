@@ -2943,9 +2943,11 @@
     "b4eb4ddacf414237a9af1a1d7ecd5762": {
       "slug": "javier-milei-y-sus-medidas-en-vivo-el-presidente-compartio-saludos-por-navidad-y-toda-b4eb4dda",
       "container": "18073382135569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-28T20:01:15.258241+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17989255241906314",
+      "published_at": "2026-12-28T20:01:20.576290+00:00"
     }
   }
 }
