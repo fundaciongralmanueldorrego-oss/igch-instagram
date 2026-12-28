@@ -2898,9 +2898,11 @@
     "1ded0b7c688c43628d33b1336386f8f7": {
       "slug": "se-acabo-el-misterio-como-es-la-serie-de-harry-potter-que-hbo-max-estreno-en-esta-nav-1ded0b7c",
       "container": "18073272878569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-28T08:53:24.702459+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18080717003470781",
+      "published_at": "2026-12-28T08:53:29.321942+00:00"
     }
   }
 }
