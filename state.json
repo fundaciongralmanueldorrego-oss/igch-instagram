@@ -2871,9 +2871,11 @@
     "67c36ccc539f4a9387fcb1f931c4bded": {
       "slug": "faustino-oro-no-se-quedara-con-el-olimpia-de-oro-y-lo-donara-despues-del-destrato-rec-67c36ccc",
       "container": "18073213040569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-28T01:43:22.242168+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18118739447163767",
+      "published_at": "2026-12-28T01:43:28.004775+00:00"
     }
   }
 }
