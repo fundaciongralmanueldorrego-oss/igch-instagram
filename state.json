@@ -2988,9 +2988,11 @@
     "847faa6b8ef5427897a104e715f74f4f": {
       "slug": "el-gobierno-cubrio-200-vacantes-judiciales-en-2026-y-va-por-100-cargos-mas-en-el-ano--847faa6b",
       "container": "18073506182569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-29T10:58:11.845415+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18446689039182034",
+      "published_at": "2026-12-29T10:58:16.375283+00:00"
     }
   }
 }
