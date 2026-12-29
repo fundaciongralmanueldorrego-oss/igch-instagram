@@ -2997,9 +2997,11 @@
     "2c973c9935014a41af414718d12d5db0": {
       "slug": "los-copitos-de-izquierda-mas-mano-de-obra-desocupada-y-jueces-entre-el-bronce-y-la-pl-2c973c99",
       "container": "18073506203569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-29T10:58:26.439653+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18131178391898321",
+      "published_at": "2026-12-29T10:58:32.162284+00:00"
     }
   }
 }
