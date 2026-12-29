@@ -2961,9 +2961,11 @@
     "8d2d328c79c644e08f4c9253e51dd77e": {
       "slug": "oro-rojo-el-tesoro-que-una-familia-cultiva-en-una-tierra-de-petroleo-y-mineria-8d2d328c",
       "container": "18073429214569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-29T02:57:53.746515+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18002080323060530",
+      "published_at": "2026-12-29T02:57:58.235419+00:00"
     }
   }
 }
