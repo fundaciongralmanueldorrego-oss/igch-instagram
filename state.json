@@ -2970,9 +2970,11 @@
     "2dc0efff53dd4dd3aa343ef7d245a0bb": {
       "slug": "jake-paul-en-la-lona-el-youtuber-mas-famoso-del-boxeo-termino-nocaut-y-hay-dudas-sobr-2dc0efff",
       "container": "18073429259569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-29T02:58:09.793267+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18139016140809681",
+      "published_at": "2026-12-29T02:58:15.830523+00:00"
     }
   }
 }
