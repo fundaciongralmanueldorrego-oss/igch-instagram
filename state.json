@@ -3006,9 +3006,11 @@
     "7d37f5c5dd664c00b532214a50224e8d": {
       "slug": "incendio-en-tierra-santa-el-fuego-destruyo-parte-del-parque-tematico-de-la-costanera--7d37f5c5",
       "container": "18073595270569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-29T18:50:46.761598+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18238804918333736",
+      "published_at": "2026-12-29T18:50:52.058987+00:00"
     }
   }
 }
