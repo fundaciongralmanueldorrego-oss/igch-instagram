@@ -3105,9 +3105,11 @@
     "401640d60adb4f53a9b8ce35269c3c31": {
       "slug": "polemica-decision-en-la-uba-una-carrera-nueva-pone-un-limite-inedito-en-la-inscripcio-401640d6",
       "container": "18073776464569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T15:35:38.452927+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18128773595587081",
+      "published_at": "2026-12-30T15:35:44.399298+00:00"
     }
   }
 }
