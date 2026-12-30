@@ -3132,9 +3132,11 @@
     "583fc8001037468280117a070d9b1e30": {
       "slug": "se-crearon-mas-de-100-000-puestos-por-la-reforma-laboral-pero-no-alcanzo-a-compensar--583fc800",
       "container": "18073836884569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T21:41:33.437660+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18188890528427420",
+      "published_at": "2026-12-30T21:41:38.528006+00:00"
     }
   }
 }
