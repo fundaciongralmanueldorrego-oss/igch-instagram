@@ -3123,9 +3123,11 @@
     "0493511441d34472b3126e1e159c6fec": {
       "slug": "milei-respaldo-la-liberacion-del-pueblo-cubano-en-medio-de-rumores-de-un-ataque-de-es-04935114",
       "container": "18073836857569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T21:41:19.281728+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18106970933553258",
+      "published_at": "2026-12-30T21:41:24.187999+00:00"
     }
   }
 }
