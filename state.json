@@ -3042,9 +3042,11 @@
     "a386da63110949bcae65dc6c923f077f": {
       "slug": "la-mujer-que-fue-agredida-con-una-botella-de-vidrio-en-villa-gesell-hizo-un-descargo--a386da63",
       "container": "18073638497569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T00:38:11.628583+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18164979208505182",
+      "published_at": "2026-12-30T00:38:16.708572+00:00"
     }
   }
 }
