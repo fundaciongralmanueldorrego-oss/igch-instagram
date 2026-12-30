@@ -3087,9 +3087,11 @@
     "6f74b98448e04148bbe4701ab36d98fe": {
       "slug": "karina-milei-sobrevolo-las-zonas-inundadas-en-chaco-y-corrientes-y-el-gobernador-vald-6f74b984",
       "container": "18073776365569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T15:35:04.198942+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18040417325905575",
+      "published_at": "2026-12-30T15:35:10.013835+00:00"
     }
   }
 }
