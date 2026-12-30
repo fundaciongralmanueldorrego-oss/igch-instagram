@@ -3051,9 +3051,11 @@
     "51c9835b3f804f29a0b827a0325f77d1": {
       "slug": "la-ley-firmada-por-trump-que-otorga-fondos-clave-para-el-control-migratorio-y-las-ope-51c9835b",
       "container": "18073638560569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T00:38:29.134761+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18111522616998178",
+      "published_at": "2026-12-30T00:38:35.481289+00:00"
     }
   }
 }
