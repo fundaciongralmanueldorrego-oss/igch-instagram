@@ -3033,9 +3033,11 @@
     "d4b4718c8fb9433ab24b7fe0520a4191": {
       "slug": "reclutamiento-de-argentinos-en-la-guerra-rusia-ucrania-cuanto-mas-peligro-aceptes-mas-d4b4718c",
       "container": "18073638473569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T00:37:55.578897+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18142956686504336",
+      "published_at": "2026-12-30T00:38:00.530180+00:00"
     }
   }
 }
