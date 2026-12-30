@@ -3096,9 +3096,11 @@
     "e6cb85f8284d4dcab07884e6f24c2d5f": {
       "slug": "javier-milei-y-sus-medidas-en-vivo-karina-milei-y-una-comitiva-oficial-evaluan-el-imp-e6cb85f8",
       "container": "18073776398569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T15:35:21.045595+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18012490872007309",
+      "published_at": "2026-12-30T15:35:26.532598+00:00"
     }
   }
 }
