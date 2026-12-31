@@ -3141,9 +3141,11 @@
     "395a5daa5b3d451b87bb22e1c9e9083f": {
       "slug": "el-clima-extremo-golpea-al-sur-de-bolivia-reportaron-22-muertos-395a5daa",
       "container": "18073866635569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-31T01:59:15.188491+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18123125542821272",
+      "published_at": "2026-12-31T01:59:20.407989+00:00"
     }
   }
 }
