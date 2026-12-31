@@ -3240,9 +3240,11 @@
     "c81287400f36458eb975abfe5e5bb105": {
       "slug": "donald-trump-y-emmanuel-macron-se-cruzaron-en-redes-sociales-tras-el-ataque-de-estado-c8128740",
       "container": "18074109344569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-31T22:52:49.716810+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18112274339371395",
+      "published_at": "2026-12-31T22:52:54.780072+00:00"
     }
   }
 }
