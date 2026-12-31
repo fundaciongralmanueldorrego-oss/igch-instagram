@@ -3168,9 +3168,11 @@
     "e09e04f18f344b3e99747a89ab849a1a": {
       "slug": "el-precio-de-la-rebeldia-en-cuba-e09e04f1",
       "container": "18073933289569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-31T09:26:20.382255+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18104097998551360",
+      "published_at": "2026-12-31T09:26:24.649771+00:00"
     }
   }
 }
