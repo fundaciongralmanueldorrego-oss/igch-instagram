@@ -3150,9 +3150,11 @@
     "e4b026a17c67464e92458efbc66a7cb0": {
       "slug": "mahiques-despejo-los-nubarrones-judiciales-de-milei-y-busca-cerrar-el-ano-con-206-mag-e4b026a1",
       "container": "18073866677569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-31T01:59:30.103982+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18460303753132219",
+      "published_at": "2026-12-31T01:59:36.881239+00:00"
     }
   }
 }
