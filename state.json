@@ -3222,9 +3222,11 @@
     "5d9534510d3c4bfb944222082492f489": {
       "slug": "inundaciones-en-el-litoral-crece-el-numero-de-evacuados-pero-la-crecida-de-los-rios-s-5d953451",
       "container": "18074109152569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-31T22:52:22.039061+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17913008640672309",
+      "published_at": "2026-12-31T22:52:27.385571+00:00"
     }
   }
 }
