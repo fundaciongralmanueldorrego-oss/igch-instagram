@@ -3276,9 +3276,11 @@
     "709ab140d60b4de6b6a4723e8bfd33b2": {
       "slug": "tim-wu-jurista-los-lideres-tecnologicos-se-equivocaron-al-creer-que-ser-amigos-de-tru-709ab140",
       "container": "18074271494569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-01T12:49:32.526818+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17950236675397048",
+      "published_at": "2027-01-01T12:49:37.849787+00:00"
     }
   }
 }
