@@ -3321,9 +3321,11 @@
     "bed117e83eb54780857f528d5acde820": {
       "slug": "estados-unidos-bombardeo-cuba-en-vivo-como-sigue-el-conflicto-y-la-advertencia-de-tru-bed117e8",
       "container": "18074367665569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-01T20:52:48.323932+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18134172901857340",
+      "published_at": "2027-01-01T20:52:53.423152+00:00"
     }
   }
 }
