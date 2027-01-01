@@ -3294,9 +3294,11 @@
     "d8efe01ac2534a8192e47ebb39f7fc11": {
       "slug": "la-justicia-ordeno-la-inhibicion-de-bienes-de-manuel-adorni-y-le-prohibio-salir-del-p-d8efe01a",
       "container": "18074271782569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-01T12:50:02.434572+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18141387214787322",
+      "published_at": "2027-01-01T12:50:08.558857+00:00"
     }
   }
 }
