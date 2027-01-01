@@ -3303,9 +3303,11 @@
     "f241e3f022b14d6cb97092c8bf18d829": {
       "slug": "quien-era-diego-britos-el-abogado-ejecutado-en-cordoba-vida-de-ensueno-negocios-vip-y-f241e3f0",
       "container": "18074367590569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-01T20:52:15.272080+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17932789560441446",
+      "published_at": "2027-01-01T20:52:21.530191+00:00"
     }
   }
 }
