@@ -3366,9 +3366,11 @@
     "8915ec63d8984a989cc919163fa871e1": {
       "slug": "siete-destacados-lideres-cristianos-latinoamericanos-fallecieron-en-2026-8915ec63",
       "container": "18074460410569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-02T09:09:01.314921+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18619277830065910",
+      "published_at": "2027-01-02T09:09:05.269432+00:00"
     }
   }
 }
