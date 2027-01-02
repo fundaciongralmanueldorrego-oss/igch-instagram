@@ -3357,9 +3357,11 @@
     "a33c5c0d8779414f984df4547b030442": {
       "slug": "por-que-la-bateria-del-movil-dura-cada-vez-menos-si-los-telefonos-son-mas-inteligente-a33c5c0d",
       "container": "18074460377569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-02T09:08:48.816304+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18484654435185332",
+      "published_at": "2027-01-02T09:08:53.551256+00:00"
     }
   }
 }
