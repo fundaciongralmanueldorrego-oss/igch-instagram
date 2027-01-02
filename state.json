@@ -3348,9 +3348,11 @@
     "fce958ceba9f471fad6f12f8a7ab4c66": {
       "slug": "luis-de-la-fuente-entrenador-de-espana-habria-sido-feliz-incluso-sin-el-exito-fce958ce",
       "container": "18074402198569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-02T01:59:40.885592+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18103349213430498",
+      "published_at": "2027-01-02T01:59:46.032094+00:00"
     }
   }
 }
