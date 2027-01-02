@@ -3339,9 +3339,11 @@
     "9a0f80f5de6046ef8566a55dc15c53bc": {
       "slug": "geronimo-rulli-aprovecho-su-oportunidad-en-manchester-city-dos-grandes-atajadas-y-el--9a0f80f5",
       "container": "18074402150569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-02T01:59:24.209270+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17921503506589656",
+      "published_at": "2027-01-02T01:59:30.706007+00:00"
     }
   }
 }
