@@ -3330,9 +3330,11 @@
     "801521bb6f11403aa9bcff94dbd88adf": {
       "slug": "dolar-hoy-y-dolar-blue-en-vivo-cotizacion-riesgo-pais-y-las-ultimas-noticias-este-mar-801521bb",
       "container": "18074402126569070",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-02T01:59:08.680739+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17923014813264024",
+      "published_at": "2027-01-02T01:59:14.379873+00:00"
     }
   }
 }
